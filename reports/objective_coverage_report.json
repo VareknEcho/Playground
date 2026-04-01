@@ -1,0 +1,1533 @@
+{
+  "generated_at_utc": "2026-03-31T01:16:31.776014+00:00",
+  "totals": {
+    "questions_total": 358,
+    "explicit_questions": 358,
+    "interactive_questions": 193,
+    "pbq_like_questions": 167,
+    "formal_objectives_total": 52,
+    "formal_objectives_covered": 52,
+    "missing_formal_objectives": 0
+  },
+  "core_summary": {
+    "Core 1": {
+      "formal_objectives_total": 27,
+      "formal_objectives_covered": 27,
+      "missing_formal_objectives": [],
+      "questions_total": 174,
+      "standard_questions": 85,
+      "interactive_questions": 89,
+      "pbq_like_questions": 79
+    },
+    "Core 2": {
+      "formal_objectives_total": 25,
+      "formal_objectives_covered": 25,
+      "missing_formal_objectives": [],
+      "questions_total": 183,
+      "standard_questions": 79,
+      "interactive_questions": 104,
+      "pbq_like_questions": 88
+    }
+  },
+  "missing_formal_objectives": [],
+  "thin_objectives": [],
+  "no_pbq_coverage": [],
+  "no_interactive_coverage": [],
+  "non_formal_objectives": [
+    {
+      "objective_id": "220-1201 TM",
+      "objective_title": "Troubleshooting methodology competency reference",
+      "objective": "220-1201 TM: Troubleshooting methodology competency reference",
+      "core": "Core 1",
+      "formal": false,
+      "total_questions": 1,
+      "standard_questions": 1,
+      "interactive_questions": 0,
+      "pbq_like_questions": 0,
+      "multiple_choice_questions": 1,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 0,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 1
+      },
+      "question_prompts": [
+        "Which troubleshooting methodology step comes immediately after identifying the problem?"
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "objective_id": "220-1201 1.1",
+      "objective_title": "Monitor mobile device hardware and use appropriate replacement techniques",
+      "objective": "220-1201 1.1: Monitor mobile device hardware and use appropriate replacement techniques",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 4,
+      "standard_questions": 2,
+      "interactive_questions": 2,
+      "pbq_like_questions": 2,
+      "multiple_choice_questions": 2,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 2,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 4
+      },
+      "question_prompts": [
+        "A phone battery is swelling. What is the best immediate action?",
+        "A phone display shows an image correctly, but touch input is inaccurate across part of the screen. Which component is the most likely failure?",
+        "A phone no longer rotates the screen when turned sideways, but touch and display still work normally. Which sensor should be checked first?",
+        "Which mobile display technology is known for deep blacks because each pixel emits its own light?"
+      ]
+    },
+    {
+      "objective_id": "220-1201 1.2",
+      "objective_title": "Compare and contrast accessories and connectivity options for mobile devices",
+      "objective": "220-1201 1.2: Compare and contrast accessories and connectivity options for mobile devices",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 4,
+      "standard_questions": 3,
+      "interactive_questions": 1,
+      "pbq_like_questions": 1,
+      "multiple_choice_questions": 3,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 1,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 4
+      },
+      "question_prompts": [
+        "Which mobile connector is reversible and commonly used for charging and data on modern phones?",
+        "What feature allows a laptop to send video, network, and peripherals through one desk connection?",
+        "A phone does not charge through a known-good cable, but wireless charging still works. Which component is the most likely fault?",
+        "Which short-range wireless technology is most commonly used for tap-to-pay and quick device pairing?"
+      ]
+    },
+    {
+      "objective_id": "220-1201 1.3",
+      "objective_title": "Configure basic mobile device network connectivity and provide application support",
+      "objective": "220-1201 1.3: Configure basic mobile device network connectivity and provide application support",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 10,
+      "standard_questions": 3,
+      "interactive_questions": 7,
+      "pbq_like_questions": 6,
+      "multiple_choice_questions": 3,
+      "multiple_response_questions": 1,
+      "pbq_style_questions": 6,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 10
+      },
+      "question_prompts": [
+        "Which mobile device method helps locate a lost corporate smartphone remotely?",
+        "Which security control requires a second form of verification beyond a password on a mobile device?",
+        "A user wants one cable from a laptop to a desk setup that includes dual monitors, Ethernet, USB devices, and charging. Which accessory should be issued?",
+        "A corporate tablet cannot be found after travel, and the company wants to protect its data immediately. Which mobile management action is most appropriate?",
+        "A user needs to share a smartphone's cellular internet connection with a laptop while traveling. Which feature should be enabled?",
+        "Which technology allows a mobile carrier line to be activated without inserting a physical SIM card?",
+        "A company wants employee devices to keep corporate data separated from personal apps and storage. Which mobile security approach is the best fit?",
+        "A user has weak cellular coverage indoors but strong wireless coverage. Which smartphone feature may allow voice calls over the office wireless network?",
+        "A smartphone battery drains quickly during the workday, and the screen is always at maximum brightness with Bluetooth and hotspot left on. What is the best first optimization step?",
+        "Which actions can a mobile device management platform commonly perform on a lost smartphone?"
+      ]
+    },
+    {
+      "objective_id": "220-1201 2.1",
+      "objective_title": "Compare and contrast TCP/UDP ports, protocols, and their purposes",
+      "objective": "220-1201 2.1: Compare and contrast TCP/UDP ports, protocols, and their purposes",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 6,
+      "standard_questions": 5,
+      "interactive_questions": 1,
+      "pbq_like_questions": 1,
+      "multiple_choice_questions": 5,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 0,
+      "pbq_match_questions": 1,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 6
+      },
+      "question_prompts": [
+        "Which port is used by HTTPS by default?",
+        "Which TCP port is used by Remote Desktop Protocol by default?",
+        "Which port is used by DNS by default?",
+        "Which protocol resolves an IPv4 address to a MAC address on the local network?",
+        "Which protocol is the best choice for secure remote command-line administration of a Linux server?",
+        "Match each service to its default port."
+      ]
+    },
+    {
+      "objective_id": "220-1201 2.2",
+      "objective_title": "Explain wireless networking technologies",
+      "objective": "220-1201 2.2: Explain wireless networking technologies",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 5,
+      "standard_questions": 2,
+      "interactive_questions": 3,
+      "pbq_like_questions": 3,
+      "multiple_choice_questions": 2,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 2,
+      "pbq_match_questions": 1,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 5
+      },
+      "question_prompts": [
+        "Which wireless encryption method is currently the strongest option for a modern small office network?",
+        "A wireless network in a small office has frequent drops near a break room microwave. Which cause is most likely?",
+        "A warehouse uses older handheld scanners that only support 2.4 GHz, while office laptops need better speed and less interference for cloud apps. Which wireless design is the BEST fit?",
+        "A two-story office has dead spots at the far end of the building, and users want one Wi-Fi name with smoother roaming instead of reconnecting manually. Which technology is the BEST fit?",
+        "Match each wireless requirement to the BEST technology or band."
+      ]
+    },
+    {
+      "objective_id": "220-1201 2.3",
+      "objective_title": "Summarize services provided by networked hosts",
+      "objective": "220-1201 2.3: Summarize services provided by networked hosts",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 4,
+      "standard_questions": 2,
+      "interactive_questions": 2,
+      "pbq_like_questions": 2,
+      "multiple_choice_questions": 2,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 2,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 4
+      },
+      "question_prompts": [
+        "A printer receives an address in the 169.254.x.x range after a reboot. Which service should be checked first?",
+        "Users at a branch office can open internal resources by IP address, but hostnames fail after the DNS server VM was moved. Which networked host service should be checked first?",
+        "A small office currently shares a USB printer from one receptionist PC, and printing stops whenever that PC is shut down. Which networked host role would BEST fix the dependency?",
+        "After a server outage, staff can still sign in with local cached credentials, but new domain logons fail and mapped drives do not reconnect. Which host should be restored first?"
+      ]
+    },
+    {
+      "objective_id": "220-1201 2.4",
+      "objective_title": "Explain common network configuration concepts",
+      "objective": "220-1201 2.4: Explain common network configuration concepts",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 15,
+      "standard_questions": 9,
+      "interactive_questions": 6,
+      "pbq_like_questions": 4,
+      "multiple_choice_questions": 9,
+      "multiple_response_questions": 2,
+      "pbq_style_questions": 3,
+      "pbq_match_questions": 1,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 15
+      },
+      "question_prompts": [
+        "Which DNS record type maps a hostname to an IPv4 address?",
+        "A user can reach local devices but not internet sites. Which setting is most likely incorrect?",
+        "Which technology allows one physical switch to carry traffic for multiple logical networks?",
+        "Which IPv6 prefix identifies a link-local address?",
+        "How many usable host addresses are available in a standard /24 IPv4 network?",
+        "Which items are common twisted-pair Ethernet cable categories?",
+        "Which subnet mask corresponds to a /26 IPv4 network?",
+        "Which technology allows multiple private IPv4 hosts to share one public address when accessing the internet?",
+        "A workstation will use a static IPv4 configuration on a small office network and must reach the internet and resolve hostnames. Which set of settings is required?",
+        "Which values are normally part of a manual IPv4 workstation configuration?",
+        "After a manual IP change, a workstation on a /23 office network can still reach 172.16.40.1 but cannot reach devices in the 172.16.41.x range that should be local. Which setting is MOST likely wrong?",
+        "A shared office printer keeps disappearing because another device was manually assigned the same IP address. What is the BEST long-term fix?",
+        "After a firewall replacement, users can browse to sites by IP address but not by hostname. Which troubleshooting path BEST isolates the problem?",
+        "A guest kiosk must browse the internet but should not reach office printers, servers, or internal name-resolution services. Which configuration is the BEST fit?",
+        "Match each network symptom to the MOST likely configuration issue."
+      ]
+    },
+    {
+      "objective_id": "220-1201 2.5",
+      "objective_title": "Compare and contrast common networking hardware devices",
+      "objective": "220-1201 2.5: Compare and contrast common networking hardware devices",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 6,
+      "standard_questions": 4,
+      "interactive_questions": 2,
+      "pbq_like_questions": 2,
+      "multiple_choice_questions": 4,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 2,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 6
+      },
+      "question_prompts": [
+        "What device forwards traffic between different IP networks?",
+        "A technician needs to deploy ceiling-mounted wireless access points without separate power adapters. Which switch capability is required?",
+        "Which transceiver standard is commonly used to connect fiber modules into modern switches?",
+        "A small office wants one edge device to sit between the ISP modem and the internal switch while handling NAT, DHCP, and basic firewalling. Which device is the BEST fit?",
+        "A technician must power a single ceiling-mounted access point from an existing non-PoE switch without replacing the switch. What is the BEST hardware addition?",
+        "A remodel leaves one ISP modem, one firewall-router appliance, one 24-port switch, and two wireless access points to reconnect. Which layout BEST restores secure office connectivity?"
+      ]
+    },
+    {
+      "objective_id": "220-1201 2.6",
+      "objective_title": "Configure basic wired and wireless SOHO networks",
+      "objective": "220-1201 2.6: Configure basic wired and wireless SOHO networks",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 7,
+      "standard_questions": 1,
+      "interactive_questions": 6,
+      "pbq_like_questions": 6,
+      "multiple_choice_questions": 1,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 5,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 1,
+      "objective_sources": {
+        "explicit": 7
+      },
+      "question_prompts": [
+        "Remote staff need secure access to internal file shares over the public internet. Which solution is the best fit?",
+        "A company wants wireless users to authenticate with individual domain credentials against a central server instead of a shared passphrase. Which solution is the best fit?",
+        "A company wants IP phones on the same switch as desktop PCs while keeping voice traffic logically separated. Which configuration is the best fit?",
+        "A technician must restore name resolution on a workstation that was manually pointed to the wrong DNS server. Use the terminal to verify and remediate the issue.",
+        "A two-room office has reliable Wi-Fi near the router but repeated drops in a back workshop after metal shelving was installed. Management wants the same internal network and minimal user disruption. What is the BEST next step?",
+        "After a router factory reset, several office PCs receive 169.254.x.x addresses and cannot reach the internet, while the modem link light is normal. Which action is the BEST next step?",
+        "A small office wants employee laptops on the internal network, guest phones limited to internet access, and IoT cameras blocked from user workstations. Which SOHO plan BEST meets the requirement?"
+      ]
+    },
+    {
+      "objective_id": "220-1201 2.7",
+      "objective_title": "Compare and contrast internet connection types, network types, and their characteristics",
+      "objective": "220-1201 2.7: Compare and contrast internet connection types, network types, and their characteristics",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 8,
+      "standard_questions": 4,
+      "interactive_questions": 4,
+      "pbq_like_questions": 4,
+      "multiple_choice_questions": 4,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 3,
+      "pbq_match_questions": 1,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 8
+      },
+      "question_prompts": [
+        "What cable type is most appropriate for a 10 Gbps fiber uplink between switches in different buildings?",
+        "A technician must connect two switches in the same wiring closet at 2.5 Gbps using existing copper cabling. Which cable category is the safest minimum choice?",
+        "A growing branch office has fiber, cable, and satellite internet options available. It needs the best low-latency connection for cloud apps and VoIP with room to scale. Which service is the BEST fit?",
+        "A branch office depends on VoIP and cloud apps. Cable internet is cheaper but has monthly outages, fiber is stable but costs more, and LTE is available. What is the BEST connectivity plan?",
+        "A new branch office needs a primary internet service for low-latency cloud access and VoIP, plus a practical backup path if the primary link fails. Which service pairing is the BEST fit?",
+        "A branch office uses VoIP phones and cloud POS. Cable service is fast but unreliable during storms, and LTE coverage is strong but metered. Which WAN design is the BEST fit?",
+        "A new office can get business fiber at a higher monthly cost or cheaper consumer cable service. The site depends on cloud phones, daily video meetings, and consistent upstream performance. What is the BEST primary service choice?",
+        "Match each site requirement to the BEST connectivity choice."
+      ]
+    },
+    {
+      "objective_id": "220-1201 2.8",
+      "objective_title": "Explain networking tools and their purposes",
+      "objective": "220-1201 2.8: Explain networking tools and their purposes",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 9,
+      "standard_questions": 4,
+      "interactive_questions": 5,
+      "pbq_like_questions": 3,
+      "multiple_choice_questions": 4,
+      "multiple_response_questions": 2,
+      "pbq_style_questions": 2,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 1,
+      "objective_sources": {
+        "explicit": 9
+      },
+      "question_prompts": [
+        "Which command tests basic IP connectivity by sending ICMP echo requests?",
+        "A user reports unstable Wi-Fi in a crowded break room. Use the terminal-style wireless output to choose the best next action.",
+        "A technician needs to find the clearest 5 GHz channel in a crowded office where users report intermittent wireless drops. Which tool is the BEST fit?",
+        "A new IP phone lost link after ceiling work, and the technician wants to verify that all wire pairs are properly terminated end to end before replacing hardware. Which tool should be used first?",
+        "A technician must trace an unlabeled drop through a cable bundle, verify the run after retermination, and check for wireless congestion in the room. Which tools are the BEST fit?",
+        "Users report that file transfers to a server pause briefly and then resume, and the technician wants proof of packet loss and retransmissions. Which tool is the BEST fit?",
+        "A new Cat6 run shows link lights, but users report unstable 2.5 Gbps connectivity after termination. Which tool should be used FIRST to validate the run end to end?",
+        "A conference-room network drop is unlabeled and dead after ceiling tiles were moved. Which diagnostic workflow is the BEST next step?",
+        "A technician is preparing to investigate an unlabeled cable run, weak Wi-Fi in one room, and suspected packet loss on a file-server connection. Which tools are the BEST to bring?"
+      ]
+    },
+    {
+      "objective_id": "220-1201 3.1",
+      "objective_title": "Compare and contrast display components and attributes",
+      "objective": "220-1201 3.1: Compare and contrast display components and attributes",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 5,
+      "standard_questions": 3,
+      "interactive_questions": 2,
+      "pbq_like_questions": 2,
+      "multiple_choice_questions": 3,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 1,
+      "pbq_match_questions": 1,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 5
+      },
+      "question_prompts": [
+        "Which display panel characteristic is most associated with IPS technology?",
+        "A user's laptop screen shows a faint image, but it is extremely dim even at full brightness. Which component is the most likely failure?",
+        "A graphic designer needs a laptop display with strong color accuracy and wide viewing angles for editing photos. Which panel technology is the BEST fit?",
+        "A user reports that a touchscreen laptop is very dim, touch input no longer works, and an external monitor displays normally. Which combination best explains the problem?",
+        "Match each display component or technology to the best description."
+      ]
+    },
+    {
+      "objective_id": "220-1201 3.2",
+      "objective_title": "Summarize basic cable types and their connectors, features, and purposes",
+      "objective": "220-1201 3.2: Summarize basic cable types and their connectors, features, and purposes",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 3,
+      "standard_questions": 1,
+      "interactive_questions": 2,
+      "pbq_like_questions": 2,
+      "multiple_choice_questions": 1,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 1,
+      "pbq_match_questions": 1,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 3
+      },
+      "question_prompts": [
+        "A user wants a single reversible external connector that can carry power, data, and high-resolution video to a docking display. Which interface is the best fit?",
+        "Which display connector is the blue 15-pin analog video interface found on older monitors and projectors?",
+        "Match each device or function to the best connector."
+      ]
+    },
+    {
+      "objective_id": "220-1201 3.3",
+      "objective_title": "Compare and contrast RAM characteristics",
+      "objective": "220-1201 3.3: Compare and contrast RAM characteristics",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 8,
+      "standard_questions": 3,
+      "interactive_questions": 5,
+      "pbq_like_questions": 5,
+      "multiple_choice_questions": 3,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 4,
+      "pbq_match_questions": 1,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 8
+      },
+      "question_prompts": [
+        "A technician needs to install memory in a desktop motherboard. What must match the board specifications?",
+        "A small-form-factor business PC needs a memory upgrade, and the motherboard documentation lists laptop-sized memory slots. Which module should be ordered?",
+        "A small server is experiencing intermittent memory errors, and the business wants the platform to detect and correct common single-bit memory faults. Which memory type should be specified?",
+        "A motherboard supports dual-channel memory. Which installation method is best for maximizing memory performance?",
+        "A laptop service manual specifies DDR5-5600 SO-DIMM memory and shows two slots. Which upgrade kit is the BEST fit?",
+        "A workstation with integrated graphics currently has one 16 GB DIMM installed in slot A2 and one empty paired slot. The user wants better memory bandwidth without replacing the existing module. What is the BEST upgrade?",
+        "A motherboard supports DDR4 unbuffered DIMMs only. Which module should be installed?",
+        "Match each memory requirement to the BEST RAM characteristic."
+      ]
+    },
+    {
+      "objective_id": "220-1201 3.4",
+      "objective_title": "Compare and contrast storage devices",
+      "objective": "220-1201 3.4: Compare and contrast storage devices",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 6,
+      "standard_questions": 2,
+      "interactive_questions": 4,
+      "pbq_like_questions": 3,
+      "multiple_choice_questions": 2,
+      "multiple_response_questions": 1,
+      "pbq_style_questions": 3,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 6
+      },
+      "question_prompts": [
+        "What is the main advantage of an SSD over a mechanical HDD?",
+        "Which RAID level provides striping with parity and can survive a single disk failure?",
+        "A video editor wants the fastest internal storage upgrade for a laptop that has an open M.2 slot supporting PCIe. Which choice fits best?",
+        "A technician must install redundant storage that can survive one failed disk and provides good read performance. Which RAID level is the most direct fit?",
+        "A technician needs to add a second internal SSD to a laptop motherboard that has an open slot labeled M.2 2280 PCIe. Which upgrade is the best fit?",
+        "Which components are commonly field-replaceable in many business laptops?"
+      ]
+    },
+    {
+      "objective_id": "220-1201 3.5",
+      "objective_title": "Install and configure motherboards, CPUs, and add-on cards",
+      "objective": "220-1201 3.5: Install and configure motherboards, CPUs, and add-on cards",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 8,
+      "standard_questions": 6,
+      "interactive_questions": 2,
+      "pbq_like_questions": 1,
+      "multiple_choice_questions": 6,
+      "multiple_response_questions": 1,
+      "pbq_style_questions": 0,
+      "pbq_match_questions": 1,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 8
+      },
+      "question_prompts": [
+        "Which component stores the firmware instructions used to start a computer?",
+        "What should be applied between a CPU and heat sink to improve thermal transfer?",
+        "Which laptop component commonly allows a device to connect to cellular data networks?",
+        "Which motherboard expansion slot is most commonly used for a modern dedicated graphics card?",
+        "A technician installs a new motherboard and CPU. The system powers on briefly and shuts off. The 24-pin ATX connector is attached. Which connection should be checked next?",
+        "A workstation needs a high-speed internal SSD that connects directly to the motherboard without a SATA data cable. Which interface should be used?",
+        "Match each workstation upgrade need to the most appropriate slot, port, or component.",
+        "Which actions are appropriate when replacing a motherboard and CPU in a workstation?"
+      ]
+    },
+    {
+      "objective_id": "220-1201 3.6",
+      "objective_title": "Install the appropriate power supply",
+      "objective": "220-1201 3.6: Install the appropriate power supply",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 4,
+      "standard_questions": 3,
+      "interactive_questions": 1,
+      "pbq_like_questions": 1,
+      "multiple_choice_questions": 3,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 1,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 4
+      },
+      "question_prompts": [
+        "Which connector provides auxiliary power directly to a PCIe graphics card?",
+        "A workstation with a new graphics card powers on, but the GPU fans spin without video output. The card has an unused 8-pin connector. What is the best next action?",
+        "Which device is designed to provide temporary battery power so a workstation can shut down gracefully during an outage?",
+        "Which power connector from a power supply is used to power a modern SATA hard drive or SATA SSD?"
+      ]
+    },
+    {
+      "objective_id": "220-1201 3.7",
+      "objective_title": "Deploy and configure multifunction devices, printers, and settings",
+      "objective": "220-1201 3.7: Deploy and configure multifunction devices, printers, and settings",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 4,
+      "standard_questions": 2,
+      "interactive_questions": 2,
+      "pbq_like_questions": 2,
+      "multiple_choice_questions": 2,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 1,
+      "pbq_match_questions": 1,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 4
+      },
+      "question_prompts": [
+        "Which printer feature keeps a confidential job held at the device until the user authenticates and releases it?",
+        "A shared office printer should keep the same IP address so workstations and scan destinations do not break. What is the best configuration?",
+        "An accounting printer should default to duplex printing from tray 2 for invoice batches while remaining shared on the network. Which action best meets that requirement?",
+        "Match each office print requirement to the best printer feature or setting."
+      ]
+    },
+    {
+      "objective_id": "220-1201 3.8",
+      "objective_title": "Perform appropriate printer maintenance",
+      "objective": "220-1201 3.8: Perform appropriate printer maintenance",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 9,
+      "standard_questions": 5,
+      "interactive_questions": 4,
+      "pbq_like_questions": 3,
+      "multiple_choice_questions": 5,
+      "multiple_response_questions": 1,
+      "pbq_style_questions": 2,
+      "pbq_match_questions": 1,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 9
+      },
+      "question_prompts": [
+        "Which printer component is responsible for permanently bonding toner to the page in a laser printer?",
+        "A laser printer's output is consistently light across the entire page, and the consumable gauge is nearly empty. What should be replaced first?",
+        "A laser printer has printed well over 150,000 pages and is now feeding paper inconsistently. What maintenance action is most appropriate?",
+        "A heavily used office laser printer has started jamming at pickup and showing wear-related feed problems after a high page count. Which action is the BEST next step?",
+        "Match each printer symptom to the most likely maintenance action or component.",
+        "Pages come out with toner that smears because it is not bonding to the paper. Which printer component should be serviced FIRST?",
+        "A laser printer still produces repeating faded defects after the toner cartridge was replaced. Which component is MOST likely worn?",
+        "A 200,000-page departmental laser printer has recurring pickup jams from tray 2 and visibly slick feed rollers. What is the BEST maintenance action?",
+        "Which actions are appropriate routine printer maintenance for a busy business laser printer?"
+      ]
+    },
+    {
+      "objective_id": "220-1201 4.1",
+      "objective_title": "Explain virtualization concepts",
+      "objective": "220-1201 4.1: Explain virtualization concepts",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 6,
+      "standard_questions": 2,
+      "interactive_questions": 4,
+      "pbq_like_questions": 4,
+      "multiple_choice_questions": 2,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 4,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 6
+      },
+      "question_prompts": [
+        "What is the role of a hypervisor?",
+        "An organization wants employees to access a full hosted desktop from thin clients at branch offices. Which solution is the best match?",
+        "A technician needs to preserve a VM's state before installing a risky application update so it can be reverted quickly if needed. Which feature should be used?",
+        "Which hypervisor type runs directly on hardware without requiring a host operating system?",
+        "A virtual machine must appear on the same network as the physical office PCs and receive its own IP address from the LAN DHCP server. Which virtual networking mode is the best fit?",
+        "A developer needs a safe environment on a workstation to test suspicious sample code without affecting the main operating system. Which approach is the best fit?"
+      ]
+    },
+    {
+      "objective_id": "220-1201 4.2",
+      "objective_title": "Summarize cloud computing concepts",
+      "objective": "220-1201 4.2: Summarize cloud computing concepts",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 9,
+      "standard_questions": 6,
+      "interactive_questions": 3,
+      "pbq_like_questions": 3,
+      "multiple_choice_questions": 6,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 2,
+      "pbq_match_questions": 1,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 9
+      },
+      "question_prompts": [
+        "Which cloud model provides virtual servers, storage, and networking that customers manage at the OS level and above?",
+        "Which scenario best describes rapid elasticity in cloud computing?",
+        "A company wants applications delivered through a web browser without managing the software locally. Which model fits best?",
+        "A development team needs a managed application platform where the provider handles the underlying infrastructure and runtime. Which service model fits best?",
+        "Which cloud model combines privately controlled resources with services hosted in a public cloud provider?",
+        "What cloud concept describes many customers securely sharing the same provider infrastructure?",
+        "A small business wants hosted email and office apps available through a browser, without maintaining local application servers. Which service model is the best fit?",
+        "Which cloud concept refers to paying only for the resources that are actually consumed?",
+        "Match each scenario to the best cloud service model."
+      ]
+    },
+    {
+      "objective_id": "220-1201 5.1",
+      "objective_title": "Troubleshoot motherboards, RAM, CPUs, and power",
+      "objective": "220-1201 5.1: Troubleshoot motherboards, RAM, CPUs, and power",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 6,
+      "standard_questions": 1,
+      "interactive_questions": 5,
+      "pbq_like_questions": 5,
+      "multiple_choice_questions": 1,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 5,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 6
+      },
+      "question_prompts": [
+        "A system clock resets every time the computer is unplugged. Which component likely failed?",
+        "After a memory upgrade, a desktop enters a boot loop and never reaches POST. Which step should be performed first?",
+        "A desktop shuts down after 20 minutes of gaming, and the case vents are packed with dust. Which corrective action is the best first step?",
+        "A laptop fan runs constantly and the system shuts down after heavy use. Which action should be performed first?",
+        "A desktop emits memory-related beep codes immediately after a RAM upgrade. Which step is the best first response?",
+        "A new high-end graphics card is installed, and the PC shuts off during 3D workloads. Which hardware check is the most appropriate first step?"
+      ]
+    },
+    {
+      "objective_id": "220-1201 5.2",
+      "objective_title": "Troubleshoot drive and RAID issues",
+      "objective": "220-1201 5.2: Troubleshoot drive and RAID issues",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 4,
+      "standard_questions": 2,
+      "interactive_questions": 2,
+      "pbq_like_questions": 1,
+      "multiple_choice_questions": 2,
+      "multiple_response_questions": 1,
+      "pbq_style_questions": 1,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 4
+      },
+      "question_prompts": [
+        "A RAID 1 array reports a degraded state after one disk fails, but the system is still online. What should be done next?",
+        "A workstation shows an imminent SMART failure warning during startup. What is the best immediate action?",
+        "A laptop reports 'No boot device found' after an SSD replacement, and firmware setup can see the new drive. Which check is the best next step?",
+        "Which symptoms commonly indicate a failing storage drive?"
+      ]
+    },
+    {
+      "objective_id": "220-1201 5.3",
+      "objective_title": "Troubleshoot video, projector, and display issues",
+      "objective": "220-1201 5.3: Troubleshoot video, projector, and display issues",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 5,
+      "standard_questions": 3,
+      "interactive_questions": 2,
+      "pbq_like_questions": 2,
+      "multiple_choice_questions": 3,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 1,
+      "pbq_match_questions": 1,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 5
+      },
+      "question_prompts": [
+        "A PC powers on but there is no display and the monitor LED is amber. What should be checked first?",
+        "A laptop is connected to a projector, but the projector displays 'No Signal.' What is the BEST first thing to verify?",
+        "A monitor flickers and reports an unsupported mode after a display adapter change. What should be adjusted first?",
+        "A presenter connects a laptop to a conference-room projector. After selecting the correct input, the projector still does not show the desktop correctly and the image appears distorted. What is the BEST next step?",
+        "Match each display or projector symptom to the most likely cause."
+      ]
+    },
+    {
+      "objective_id": "220-1201 5.4",
+      "objective_title": "Troubleshoot common mobile device issues",
+      "objective": "220-1201 5.4: Troubleshoot common mobile device issues",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 4,
+      "standard_questions": 2,
+      "interactive_questions": 2,
+      "pbq_like_questions": 1,
+      "multiple_choice_questions": 2,
+      "multiple_response_questions": 1,
+      "pbq_style_questions": 1,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 4
+      },
+      "question_prompts": [
+        "A smartphone only charges if the cable is held at a precise angle, and multiple known-good cables behave the same way. What is the most likely cause?",
+        "A phone was dropped and now shows 'No SIM' while Wi-Fi still works. What should be checked first?",
+        "A tablet display is visible, but touch input registers in the wrong places after the device was dropped. Which component is the most likely fault?",
+        "Which symptoms commonly indicate a failing mobile device battery or charging subsystem?"
+      ]
+    },
+    {
+      "objective_id": "220-1201 5.5",
+      "objective_title": "Troubleshoot common printer issues",
+      "objective": "220-1201 5.5: Troubleshoot common printer issues",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 5,
+      "standard_questions": 2,
+      "interactive_questions": 3,
+      "pbq_like_questions": 3,
+      "multiple_choice_questions": 2,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 3,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 5
+      },
+      "question_prompts": [
+        "A laser printer is producing ghosted images on the page. Which component is commonly involved?",
+        "A laser printer repeatedly jams when pulling paper from tray 2, but tray 1 works normally. Which component should be inspected first?",
+        "An inkjet printer is producing broken or missing horizontal lines, but the correct paper and cartridges are installed. What maintenance action is the best first step?",
+        "A network printer is online and users can queue jobs, but nothing prints after a secure-print policy change. What is the BEST next step?",
+        "A shared network printer is online and accepting jobs, but nothing prints after a hardening change. Which troubleshooting path is the BEST next step?"
+      ]
+    },
+    {
+      "objective_id": "220-1201 5.6",
+      "objective_title": "Troubleshoot common wired and wireless network issues",
+      "objective": "220-1201 5.6: Troubleshoot common wired and wireless network issues",
+      "core": "Core 1",
+      "formal": true,
+      "total_questions": 10,
+      "standard_questions": 3,
+      "interactive_questions": 7,
+      "pbq_like_questions": 7,
+      "multiple_choice_questions": 3,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 5,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 2,
+      "objective_sources": {
+        "explicit": 10
+      },
+      "question_prompts": [
+        "A user reports intermittent network drops on one workstation. Which action is the best quick isolation step?",
+        "A workstation can browse internet sites by IP address but not by hostname. Which service is most likely malfunctioning?",
+        "A network printer was moved to another office and now shows no network link light. What should be checked first?",
+        "Several users near one access point report low throughput while neighboring APs use overlapping 2.4 GHz channels. What adjustment is most likely to help?",
+        "Users receive duplicate IP address warnings after a technician manually configured a printer. What is the most likely issue?",
+        "A wired workstation can reach internal servers by IP address but cannot open them by hostname. Use the terminal results to identify the best fix.",
+        "A desktop connected to a conference-room Ethernet jack cannot reach local or internet resources. Use the terminal evidence to identify the most likely problem.",
+        "A laptop can reach internal resources by IP address, but hostnames fail and the VPN reconnects repeatedly after the user manually edited adapter settings. What is the BEST first thing to verify?",
+        "A docked laptop shows the external display, but conference-room audio is missing and the user's VPN drops only while docked. Which troubleshooting path is the BEST first approach?",
+        "A user's VPN connects successfully and internet access works, but internal servers fail by name while direct IP access succeeds. What is the BEST next step?"
+      ]
+    },
+    {
+      "objective_id": "220-1201 TM",
+      "objective_title": "Troubleshooting methodology competency reference",
+      "objective": "220-1201 TM: Troubleshooting methodology competency reference",
+      "core": "Core 1",
+      "formal": false,
+      "total_questions": 1,
+      "standard_questions": 1,
+      "interactive_questions": 0,
+      "pbq_like_questions": 0,
+      "multiple_choice_questions": 1,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 0,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 1
+      },
+      "question_prompts": [
+        "Which troubleshooting methodology step comes immediately after identifying the problem?"
+      ]
+    },
+    {
+      "objective_id": "220-1202 1.1",
+      "objective_title": "Explain basic features of Microsoft Windows editions",
+      "objective": "220-1202 1.1: Explain basic features of Microsoft Windows editions",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 4,
+      "standard_questions": 2,
+      "interactive_questions": 2,
+      "pbq_like_questions": 2,
+      "multiple_choice_questions": 2,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 1,
+      "pbq_match_questions": 1,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 4
+      },
+      "question_prompts": [
+        "Which Windows edition is the minimum common choice when a business laptop must join an on-premises Active Directory domain?",
+        "Which Windows edition is the best fit for a large organization that needs advanced enterprise management and deployment features at scale?",
+        "A remote employee's new laptop must support BitLocker, host inbound Remote Desktop sessions, and join the company domain. Which Windows edition is the most appropriate minimum fit?",
+        "Match each Windows requirement to the most appropriate edition."
+      ]
+    },
+    {
+      "objective_id": "220-1202 1.2",
+      "objective_title": "Explain Windows features and tools",
+      "objective": "220-1202 1.2: Explain Windows features and tools",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 11,
+      "standard_questions": 7,
+      "interactive_questions": 4,
+      "pbq_like_questions": 4,
+      "multiple_choice_questions": 7,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 3,
+      "pbq_match_questions": 1,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 11
+      },
+      "question_prompts": [
+        "Which Windows tool is commonly used to view and stop startup applications?",
+        "What does the `ipconfig /all` command display on Windows?",
+        "What is Safe Mode primarily used for?",
+        "Which Windows feature can restore critical system files and settings to an earlier state without targeting personal documents?",
+        "A user needs a command-line tool to repair corrupted protected Windows system files. Which tool should be used first?",
+        "A recently installed device driver is causing crashes, but the system still boots. Which action is the best first rollback step?",
+        "Which Windows utility is commonly used to create, delete, and extend disk partitions through a graphical interface?",
+        "Which Windows command is commonly used to map a network share to a drive letter?",
+        "Which Windows command displays a list of currently running processes from the command line?",
+        "A help desk technician needs to find critical startup and application crash details after a Windows issue. Which utility should be opened first?",
+        "Match each command to its primary use."
+      ]
+    },
+    {
+      "objective_id": "220-1202 1.3",
+      "objective_title": "Use the appropriate Microsoft Windows settings and features",
+      "objective": "220-1202 1.3: Use the appropriate Microsoft Windows settings and features",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 5,
+      "standard_questions": 2,
+      "interactive_questions": 3,
+      "pbq_like_questions": 2,
+      "multiple_choice_questions": 2,
+      "multiple_response_questions": 1,
+      "pbq_style_questions": 1,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 1,
+      "objective_sources": {
+        "explicit": 5
+      },
+      "question_prompts": [
+        "Which file system is the standard default for modern Windows installations?",
+        "Which Windows recovery option reinstalls the operating system while allowing the user to keep personal files?",
+        "A Windows application stops responding and must be terminated from the command line. Which command is the best fit?",
+        "Which are common desktop or client file systems across major operating systems?",
+        "A Windows 11 laptop began crashing after an abrupt power loss. Use the terminal output to choose the best next remediation step."
+      ]
+    },
+    {
+      "objective_id": "220-1202 1.4",
+      "objective_title": "Use common support tools and commands in macOS",
+      "objective": "220-1202 1.4: Use common support tools and commands in macOS",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 10,
+      "standard_questions": 6,
+      "interactive_questions": 4,
+      "pbq_like_questions": 3,
+      "multiple_choice_questions": 6,
+      "multiple_response_questions": 1,
+      "pbq_style_questions": 1,
+      "pbq_match_questions": 2,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 10
+      },
+      "question_prompts": [
+        "Which macOS utility is designed for scheduled backups and easy file restoration?",
+        "Which macOS utility is used to view CPU, memory, disk, and network usage for running processes?",
+        "Which macOS utility should a technician use to run First Aid or erase an external drive?",
+        "Which macOS utility or settings pane is used to choose which installed operating system the Mac boots from by default?",
+        "Match each macOS support task to the best built-in tool.",
+        "Which are common built-in macOS support tools a technician may use during troubleshooting?",
+        "A managed MacBook's fans are constantly running and battery life dropped sharply right after a menu-bar app update. Which built-in macOS tool should a technician open FIRST to confirm which process is consuming resources?",
+        "A Mac shut down unexpectedly, and afterward the internal drive mounts inconsistently and files sometimes fail to open. Which built-in macOS utility should be used FIRST before attempting a restore?",
+        "A technician needs to verify a Mac startup disk, capture a user backup before deeper repair, and then restore the user's files after remediation. Which workflow is the BEST fit?",
+        "Match each macOS support task to the BEST built-in tool."
+      ]
+    },
+    {
+      "objective_id": "220-1202 1.5",
+      "objective_title": "Use common support tools and commands in Linux and scripting",
+      "objective": "220-1202 1.5: Use common support tools and commands in Linux and scripting",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 4,
+      "standard_questions": 3,
+      "interactive_questions": 1,
+      "pbq_like_questions": 1,
+      "multiple_choice_questions": 3,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 1,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 4
+      },
+      "question_prompts": [
+        "In Linux or macOS, which numeric permission value corresponds to `rwxr-xr--`?",
+        "Which Linux or macOS command prints the current working directory?",
+        "Which Linux command is primarily used to change file or directory permissions?",
+        "A Linux technician needs to view the current interface addresses on a modern distribution. Which command is the best fit?"
+      ]
+    },
+    {
+      "objective_id": "220-1202 1.6",
+      "objective_title": "Configure and manage Microsoft Windows",
+      "objective": "220-1202 1.6: Configure and manage Microsoft Windows",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 4,
+      "standard_questions": 1,
+      "interactive_questions": 3,
+      "pbq_like_questions": 3,
+      "multiple_choice_questions": 1,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 2,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 1,
+      "objective_sources": {
+        "explicit": 4
+      },
+      "question_prompts": [
+        "A department wants only accounting staff to modify files in a shared folder on a Windows workstation. Which control is most relevant?",
+        "A business laptop must join an Active Directory domain, but it is running a Windows edition that does not support domain join. Which edition upgrade is the most direct fix?",
+        "Which Windows administrative utility contains the Local Users and Groups snap-in on supported editions?",
+        "A shared Windows printer suddenly stopped processing queued jobs. Use the terminal to inspect the service state and remediate the issue."
+      ]
+    },
+    {
+      "objective_id": "220-1202 2.1",
+      "objective_title": "Explain common security concepts",
+      "objective": "220-1202 2.1: Explain common security concepts",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 23,
+      "standard_questions": 13,
+      "interactive_questions": 10,
+      "pbq_like_questions": 7,
+      "multiple_choice_questions": 13,
+      "multiple_response_questions": 3,
+      "pbq_style_questions": 5,
+      "pbq_match_questions": 2,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 23
+      },
+      "question_prompts": [
+        "What is the principle of least privilege?",
+        "Which authentication factor category does a fingerprint belong to?",
+        "Which security model assumes no device or user should be trusted automatically, even when already inside the network perimeter?",
+        "A smart card used for logon is an example of which authentication factor?",
+        "A payroll database was altered without authorization, making the information inaccurate. Which security concept was violated?",
+        "Digital signatures are most closely associated with which security concept?",
+        "Match each security term to the best description.",
+        "Which are examples of technical security controls?",
+        "After an MFA policy change, several remote users with company laptops can no longer sign in, but password resets do not help. What is the BEST next step before excluding them from MFA?",
+        "A vendor needs remote access to a firewall for a 2-hour maintenance window. Which approach BEST balances security and availability?",
+        "A workstation shows malware pop-ups, the user approved an unexpected MFA prompt, and suspicious outbound traffic is still active. Which remediation order is the BEST next step?",
+        "A user clicked a phishing link, approved an unexpected MFA prompt, and installed a 'browser update' tool. Which actions are the BEST immediate priorities?",
+        "Match each security or connectivity scenario to the BEST control or next action.",
+        "A contractor needs administrative access to two managed MacBooks for an after-hours fix. Which approach BEST applies least privilege and accountability?",
+        "A user receives an unexpected MFA prompt and then asks the help desk to disable MFA so work can continue. What is the BEST next step?",
+        "A vendor must access a finance Mac remotely for a one-time maintenance task involving sensitive data. Which control set BEST fits the situation?",
+        "A support team wants to reduce the impact of account compromise on company laptops without making routine work impossible. Which design BEST reflects zero trust and least privilege?",
+        "An employee reports repeated unexpected MFA prompts for the VPN app and finally approved one by mistake. Seconds later, successful sign-ins appear from an unfamiliar location. What is the BEST immediate response?",
+        "A user clicked a phishing link and entered credentials into a fake Microsoft 365 page, but no malware executed. Which response package is the BEST next step?",
+        "A help desk manager wants technicians to stop sharing one domain admin account while still allowing audited elevation when needed. Which change BEST applies least privilege and accountability?",
+        "A user on the internal LAN is blocked from an HR application until device health and MFA are verified, even though the user is already inside the office. Which security model is being applied?",
+        "A finance team wants to reduce damage if one employee account is compromised, but staff still need normal daily access to cloud apps. Which control package BEST fits?",
+        "Which controls BEST reduce the blast radius of a compromised user credential?"
+      ]
+    },
+    {
+      "objective_id": "220-1202 2.3",
+      "objective_title": "Explain common malware attacks, vectors, threats, and vulnerabilities",
+      "objective": "220-1202 2.3: Explain common malware attacks, vectors, threats, and vulnerabilities",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 4,
+      "standard_questions": 1,
+      "interactive_questions": 3,
+      "pbq_like_questions": 3,
+      "multiple_choice_questions": 1,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 2,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 1,
+      "objective_sources": {
+        "explicit": 4
+      },
+      "question_prompts": [
+        "Several files on a workstation suddenly become unreadable, and a note demands payment for the decryption key. What type of malware is most likely involved?",
+        "Which type of malware is specifically designed to record what a user types?",
+        "An employee finds an unknown USB drive in the parking lot outside the office. What is the best response?",
+        "A workstation resolves the company intranet to a suspicious external address after a malware incident. Use the terminal to inspect and remediate the local file issue."
+      ]
+    },
+    {
+      "objective_id": "220-1202 2.4",
+      "objective_title": "Explain common social engineering attacks, threats, and vulnerabilities",
+      "objective": "220-1202 2.4: Explain common social engineering attacks, threats, and vulnerabilities",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 8,
+      "standard_questions": 4,
+      "interactive_questions": 4,
+      "pbq_like_questions": 3,
+      "multiple_choice_questions": 4,
+      "multiple_response_questions": 1,
+      "pbq_style_questions": 2,
+      "pbq_match_questions": 1,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 8
+      },
+      "question_prompts": [
+        "Which type of attack tricks a user into revealing credentials through a fake message or website?",
+        "An employee receives an email that appears to come from payroll asking for an urgent password reset through a link. What threat does this most closely represent?",
+        "Which type of social engineering attack involves following an authorized person into a restricted area without proper authentication?",
+        "Which social engineering attack uses a phone call or voice message to trick a user into revealing sensitive information?",
+        "A user receives an unexpected MFA push notification but is not trying to sign in anywhere. What should the user do first?",
+        "Which social engineering tactic involves watching a user type credentials or view confidential information over their shoulder?",
+        "Which practices help reduce phishing risk for end users?",
+        "Match each threat to the best description."
+      ]
+    },
+    {
+      "objective_id": "220-1202 2.6",
+      "objective_title": "Implement procedures for basic SOHO malware removal",
+      "objective": "220-1202 2.6: Implement procedures for basic SOHO malware removal",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 4,
+      "standard_questions": 1,
+      "interactive_questions": 3,
+      "pbq_like_questions": 2,
+      "multiple_choice_questions": 1,
+      "multiple_response_questions": 1,
+      "pbq_style_questions": 1,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 1,
+      "objective_sources": {
+        "explicit": 4
+      },
+      "question_prompts": [
+        "A Windows workstation now shows pop-ups and browser redirects after a freeware install. Use the terminal evidence to choose the best next action.",
+        "A home-office PC starts showing pop-ups and browser redirects immediately after a free codec pack is installed. What is the BEST first step in basic SOHO malware removal?",
+        "A home-office workstation is isolated after malware symptoms appear, and the antivirus signatures are six months old. What is the BEST next step?",
+        "Which actions belong in a basic SOHO malware-removal process after initial containment?"
+      ]
+    },
+    {
+      "objective_id": "220-1202 2.7",
+      "objective_title": "Apply workstation security options and hardening techniques",
+      "objective": "220-1202 2.7: Apply workstation security options and hardening techniques",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 7,
+      "standard_questions": 3,
+      "interactive_questions": 4,
+      "pbq_like_questions": 4,
+      "multiple_choice_questions": 3,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 4,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 7
+      },
+      "question_prompts": [
+        "Why is full-disk encryption used on laptops?",
+        "Which practice helps defend against malicious USB devices in the workplace?",
+        "A help desk team wants user accounts to lock after repeated failed sign-in attempts. Which control are they implementing?",
+        "A technician must secure a small fleet of company laptops used on public Wi-Fi. Which control adds the strongest protection for local data if a device is stolen?",
+        "A company wants to reduce the risk of malicious code launching automatically from USB drives. Which setting should be disabled?",
+        "Which tool helps users create and store unique complex passwords for many sites without reusing the same credential everywhere?",
+        "A company wants administrators to do everyday work without elevated rights whenever possible. Which practice best supports that goal?"
+      ]
+    },
+    {
+      "objective_id": "220-1202 2.8",
+      "objective_title": "Apply common methods for securing mobile devices",
+      "objective": "220-1202 2.8: Apply common methods for securing mobile devices",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 4,
+      "standard_questions": 2,
+      "interactive_questions": 2,
+      "pbq_like_questions": 1,
+      "multiple_choice_questions": 2,
+      "multiple_response_questions": 1,
+      "pbq_style_questions": 1,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 4
+      },
+      "question_prompts": [
+        "Which mobile security approach keeps corporate email and files separate from a user's personal apps on a BYOD phone?",
+        "Which setting most directly reduces the risk of unauthorized local access to a lost smartphone?",
+        "A company issues tablets to traveling employees and wants to enforce passcodes, require encryption, and remotely wipe lost devices. What is the best solution?",
+        "Which controls are appropriate for securing a corporate smartphone?"
+      ]
+    },
+    {
+      "objective_id": "220-1202 2.9",
+      "objective_title": "Compare and contrast common data destruction and disposal methods",
+      "objective": "220-1202 2.9: Compare and contrast common data destruction and disposal methods",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 4,
+      "standard_questions": 2,
+      "interactive_questions": 2,
+      "pbq_like_questions": 2,
+      "multiple_choice_questions": 2,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 1,
+      "pbq_match_questions": 1,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 4
+      },
+      "question_prompts": [
+        "Which method is specifically designed to render magnetic data unreadable by disrupting the magnetic field on a hard drive?",
+        "Which disposal method is most appropriate for printed documents containing customer Social Security numbers?",
+        "A company is retiring several failed SSDs from executive laptops, and policy requires the data to be unrecoverable before disposal. Which action best meets the requirement?",
+        "Match each media type to the best destruction or disposal method."
+      ]
+    },
+    {
+      "objective_id": "220-1202 2.10",
+      "objective_title": "Apply security settings on SOHO wireless and wired networks",
+      "objective": "220-1202 2.10: Apply security settings on SOHO wireless and wired networks",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 15,
+      "standard_questions": 8,
+      "interactive_questions": 7,
+      "pbq_like_questions": 5,
+      "multiple_choice_questions": 8,
+      "multiple_response_questions": 2,
+      "pbq_style_questions": 3,
+      "pbq_match_questions": 2,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 15
+      },
+      "question_prompts": [
+        "Which security tool monitors and filters incoming and outgoing network traffic based on rules?",
+        "A 6-person office with modern laptops and phones wants strong wireless security with minimal administrative overhead. Which wireless security mode is the best fit?",
+        "Why should WPS be disabled on a small office wireless router?",
+        "Match each SOHO router setting to the most secure choice for a small business.",
+        "Which steps are appropriate for hardening a small office wireless router?",
+        "After a small office router replacement, newer laptops connect normally but older tablets fail to join the secure wireless network. Management wants to keep the network locked down. What is the BEST next step?",
+        "Match each security or connectivity symptom after a router or policy change to the BEST next action.",
+        "A small office moved staff laptops to WPA3-Personal, but older handheld scanners can no longer join after the router refresh. Management wants to keep employee devices on the strongest practical setting while restoring the scanners temporarily. What is the BEST next step?",
+        "Guests connected to a small office wireless network can reach an internal file share after a router replacement. What is the BEST fix?",
+        "A small office needs secure staff Wi-Fi, guest access, and one legacy inventory tablet that cannot use WPA3. Which wireless design is the BEST fit?",
+        "A small office has staff laptops, IoT cameras, and guest devices sharing one flat network after a router upgrade. Which segmentation plan is the BEST next step?",
+        "A small office upgraded the main wireless network to WPA3-Personal, but a legacy label printer only supports WPA2 with AES. Management wants employee laptops to stay on the strongest practical setting without replacing the printer today. What is the BEST design?",
+        "A small office router currently forwards RDP from the internet to an internal admin PC so a vendor can connect occasionally. Leadership wants a safer approach without buying enterprise hardware. What is the BEST change?",
+        "A small office owner wants guest Wi-Fi to reach only the internet, staff printers reachable by employees, and router administration unavailable from the internet except during approved support windows. Which plan BEST fits?",
+        "A technician is hardening a small-office router after suspicious remote logins. Which actions are the BEST immediate steps?"
+      ]
+    },
+    {
+      "objective_id": "220-1202 2.11",
+      "objective_title": "Configure relevant security settings in a browser",
+      "objective": "220-1202 2.11: Configure relevant security settings in a browser",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 4,
+      "standard_questions": 2,
+      "interactive_questions": 2,
+      "pbq_like_questions": 2,
+      "multiple_choice_questions": 2,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 2,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 4
+      },
+      "question_prompts": [
+        "A browser warns that a site certificate is invalid when a user tries to access an internal portal. What should the user do first?",
+        "Users on shared office PCs keep allowing browser notifications from fake 'virus alert' sites. Which browser setting should be tightened first?",
+        "A shared reception workstation should stop storing saved passwords and payment autofill data in the browser. Which change BEST fits the requirement?",
+        "A finance team wants to reduce the risk of malicious browser add-ons on shared workstations. Which browser control is the BEST fit?"
+      ]
+    },
+    {
+      "objective_id": "220-1202 3.1",
+      "objective_title": "Troubleshoot common Windows OS issues",
+      "objective": "220-1202 3.1: Troubleshoot common Windows OS issues",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 18,
+      "standard_questions": 1,
+      "interactive_questions": 17,
+      "pbq_like_questions": 17,
+      "multiple_choice_questions": 1,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 16,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 1,
+      "objective_sources": {
+        "explicit": 18
+      },
+      "question_prompts": [
+        "A Windows PC shows repeated blue screens immediately after a video driver update. Which action is the best first step?",
+        "A workstation takes several minutes to reach the desktop, and dozens of nonessential applications launch at sign-in. What should be reviewed first?",
+        "After an operating system update, a legacy application will not launch on one Windows 11 workstation. Which action is a reasonable next step before reinstalling the OS?",
+        "A Windows user can sign in, but the desktop is blank except for a mouse pointer after Explorer crashes during logon. Which process is most relevant?",
+        "Print jobs remain in the queue and never reach the printer, even after the printer is confirmed online. Which Windows service should be restarted first?",
+        "A user says a website still shows an older version of a page after the site was updated company-wide. What should be tried first?",
+        "An application installation stops with a message that the destination drive has insufficient free space. What should be checked first?",
+        "A workstation is slow, and Task Manager shows a single application consuming nearly all available RAM. Which action is the best immediate troubleshooting step?",
+        "A user cannot open `.pdf` attachments even though the files download correctly. Which setting should be checked first?",
+        "A Windows feature update repeatedly downloads but fails during installation on one workstation. Which local factor should be checked first before reattempting the update?",
+        "A user docks a laptop and can see video on an external monitor, but all sound still comes from the laptop speakers. What should be checked first?",
+        "A website was moved to a new server, but one workstation still resolves it to the old address after DNS records changed. Which action is the best first step?",
+        "An application reports 'Access denied' when saving files into a protected system location. Which response is the most appropriate?",
+        "A user changed their corporate password and now the browser repeatedly prompts for the old one when accessing a web portal. What should be checked first?",
+        "A user signs in and is loaded into a temporary Windows profile with missing desktop settings and documents. What is the most likely issue?",
+        "An email client appears connected, but no new mail arrives because the application is set to 'Work Offline.' What should be changed?",
+        "A user signs in to Windows and sees only a black screen with a movable cursor. Use the terminal evidence to choose the best next action.",
+        "A Windows laptop can browse by IP address but not by hostname, and the VPN client reports it cannot resolve the gateway after a security suite update. What is the BEST next step?"
+      ]
+    },
+    {
+      "objective_id": "220-1202 3.2",
+      "objective_title": "Troubleshoot common mobile OS and application issues",
+      "objective": "220-1202 3.2: Troubleshoot common mobile OS and application issues",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 5,
+      "standard_questions": 1,
+      "interactive_questions": 4,
+      "pbq_like_questions": 4,
+      "multiple_choice_questions": 1,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 4,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 5
+      },
+      "question_prompts": [
+        "A user reports that email on a smartphone no longer syncs after they changed their account password. What should be checked first?",
+        "A mobile app crashes immediately after a recent update, but the phone otherwise works normally. Which action is the best first step?",
+        "A mobile device cannot install an app update because the operating system reports insufficient storage. What is the best first corrective action?",
+        "After a company password reset and a new MDM compliance policy, a phone can browse the web but the mail app and company chat app both stop syncing. What is the BEST next step?",
+        "A phone stopped syncing company mail after a password reset and new compliance rules were pushed. Which troubleshooting path is the BEST next step?"
+      ]
+    },
+    {
+      "objective_id": "220-1202 3.3",
+      "objective_title": "Troubleshoot common mobile OS and application security issues",
+      "objective": "220-1202 3.3: Troubleshoot common mobile OS and application security issues",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 4,
+      "standard_questions": 2,
+      "interactive_questions": 2,
+      "pbq_like_questions": 1,
+      "multiple_choice_questions": 2,
+      "multiple_response_questions": 1,
+      "pbq_style_questions": 1,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 4
+      },
+      "question_prompts": [
+        "A smartphone user installed an app from an unofficial source, and the phone now shows repeated fake cleanup alerts. What should be done first?",
+        "A company phone keeps failing compliance checks because it was rooted to install unsupported software. What is the best remediation?",
+        "A tablet shows certificate warnings only when users open links from a recently installed QR-scanner app. What is the best first response?",
+        "Which signs suggest a mobile device may have a malicious or policy-violating app installed?"
+      ]
+    },
+    {
+      "objective_id": "220-1202 3.4",
+      "objective_title": "Troubleshoot common personal computer security issues",
+      "objective": "220-1202 3.4: Troubleshoot common personal computer security issues",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 7,
+      "standard_questions": 1,
+      "interactive_questions": 6,
+      "pbq_like_questions": 4,
+      "multiple_choice_questions": 1,
+      "multiple_response_questions": 2,
+      "pbq_style_questions": 4,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 7
+      },
+      "question_prompts": [
+        "A browser opens unexpected tabs and redirects search results after a freeware install. Which response is most appropriate?",
+        "A user reports that every web browser on the system closes a few seconds after launch, but other applications run normally. Which troubleshooting method is the best next step?",
+        "Users report certificate warnings on multiple sites from one workstation, and the system clock is several months off. What should be corrected first?",
+        "Which symptoms commonly indicate a malware infection on a workstation?",
+        "A user installed a free PDF converter, and now the browser redirects to ads while the remote-support client no longer connects. After isolating the PC from the network, what is the BEST next step?",
+        "A user installed freeware, then browser redirects started and the remote-support agent stopped connecting. Which remediation sequence is the BEST next step after isolating the PC?",
+        "A workstation shows browser redirects, unexpected pop-ups, and the remote-support agent cannot connect after freeware installation. Which actions are the BEST immediate priorities?"
+      ]
+    },
+    {
+      "objective_id": "220-1202 4.1",
+      "objective_title": "Implement best practices for documentation and support information management",
+      "objective": "220-1202 4.1: Implement best practices for documentation and support information management",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 10,
+      "standard_questions": 4,
+      "interactive_questions": 6,
+      "pbq_like_questions": 5,
+      "multiple_choice_questions": 4,
+      "multiple_response_questions": 1,
+      "pbq_style_questions": 4,
+      "pbq_match_questions": 1,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 10
+      },
+      "question_prompts": [
+        "What should a technician do after resolving an issue in a ticketing system?",
+        "A finance laptop is confiscated for an internal investigation. Which practice is most important when handling the drive and device afterward?",
+        "An issue must be escalated to a senior administrator after standard troubleshooting fails. What should the technician provide with the escalation?",
+        "A departing employee returns a company laptop, smartphone, and key card. What should the technician or administrator do first as part of an offboarding checklist?",
+        "Which document records the approved owner, value, and identifying information for company hardware over time?",
+        "Match each document or record to its best use.",
+        "A technician resolves an intermittent managed-Mac VPN issue caused by an expired certificate profile. Which ticket note is MOST valuable for future support?",
+        "After repeated login-keychain prompts on several managed Macs are resolved by updating an expired configuration profile, what is the BEST follow-up documentation action?",
+        "A technician reimages a compromised MacBook, rotates credentials, and restores the user's approved data. Which documentation package BEST closes the incident?",
+        "An escalation engineer asks for a clean handoff on an intermittent Mac VPN and certificate issue affecting traveling users. Which details are the BEST items to include?"
+      ]
+    },
+    {
+      "objective_id": "220-1202 4.2",
+      "objective_title": "Apply change management procedures",
+      "objective": "220-1202 4.2: Apply change management procedures",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 4,
+      "standard_questions": 1,
+      "interactive_questions": 3,
+      "pbq_like_questions": 3,
+      "multiple_choice_questions": 1,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 3,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 4
+      },
+      "question_prompts": [
+        "What is the purpose of maintaining good change management documentation?",
+        "A planned network change may interrupt service for users in accounting. Which step should occur before the change window begins?",
+        "A network change is planned for a weekend window. What should be prepared before implementation to reduce business risk if the change fails?",
+        "A firewall rule change is approved, users are notified, and device backups are complete. What is the BEST final preparation before the change window begins?"
+      ]
+    },
+    {
+      "objective_id": "220-1202 4.3",
+      "objective_title": "Implement workstation backup and recovery methods",
+      "objective": "220-1202 4.3: Implement workstation backup and recovery methods",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 5,
+      "standard_questions": 1,
+      "interactive_questions": 4,
+      "pbq_like_questions": 3,
+      "multiple_choice_questions": 1,
+      "multiple_response_questions": 1,
+      "pbq_style_questions": 2,
+      "pbq_match_questions": 1,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 5
+      },
+      "question_prompts": [
+        "A company claims its backups are working, but no one has verified them in months. What should be scheduled to confirm recoverability?",
+        "Match each backup or recovery goal to the best validation or recovery method.",
+        "A finance workstation's SSD fails completely, and the business wants the machine restored to replacement hardware with the OS, applications, and settings as quickly as possible. Which recovery method is BEST?",
+        "A company runs nightly workstation backups, but no one has confirmed whether the recovery process actually works. Which action is the BEST validation step?",
+        "After ransomware is removed from a workstation and the drive is reimaged, which steps are the BEST to return the user safely to service?"
+      ]
+    },
+    {
+      "objective_id": "220-1202 4.4",
+      "objective_title": "Summarize common safety procedures and environmental impacts",
+      "objective": "220-1202 4.4: Summarize common safety procedures and environmental impacts",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 7,
+      "standard_questions": 5,
+      "interactive_questions": 2,
+      "pbq_like_questions": 2,
+      "multiple_choice_questions": 5,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 2,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 7
+      },
+      "question_prompts": [
+        "Before opening a computer case to replace parts, what should a technician do first?",
+        "Why is an antistatic wrist strap used during hardware repair?",
+        "A user spills liquid into a keyboard and laptop chassis while the device is still powered on. What is the best immediate response?",
+        "Which document should a technician consult first for information about safe handling and cleanup of a hazardous chemical spill?",
+        "A technician must move a large multifunction printer up a short ramp into an office. What is the safest approach?",
+        "How should depleted laptop batteries be handled in most business environments?",
+        "Which practice helps reduce trip hazards and accidental disconnections in a workspace with multiple devices and cables?"
+      ]
+    },
+    {
+      "objective_id": "220-1202 4.5",
+      "objective_title": "Explain prohibited content, privacy, licensing, and policy concepts",
+      "objective": "220-1202 4.5: Explain prohibited content, privacy, licensing, and policy concepts",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 7,
+      "standard_questions": 5,
+      "interactive_questions": 2,
+      "pbq_like_questions": 1,
+      "multiple_choice_questions": 5,
+      "multiple_response_questions": 1,
+      "pbq_style_questions": 0,
+      "pbq_match_questions": 1,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 7
+      },
+      "question_prompts": [
+        "Which action best protects confidential customer information when disposing of a storage drive?",
+        "Which practice best protects confidential paper records that are no longer needed?",
+        "What should a technician do before leaving a logged-in workstation unattended in a public or shared area?",
+        "A technician discovers that a company PC has an unlicensed copy of a paid application installed. What is the BEST next step?",
+        "While troubleshooting a user's company laptop, a technician notices personal tax documents open on the desktop that are unrelated to the ticket. What should the technician do?",
+        "Match each policy, privacy, or licensing situation to the best technician response.",
+        "Which actions are appropriate when a technician encounters possible privacy, licensing, or prohibited-content issues on a company device?"
+      ]
+    },
+    {
+      "objective_id": "220-1202 4.6",
+      "objective_title": "Use proper communication techniques and professionalism",
+      "objective": "220-1202 4.6: Use proper communication techniques and professionalism",
+      "core": "Core 2",
+      "formal": true,
+      "total_questions": 5,
+      "standard_questions": 1,
+      "interactive_questions": 4,
+      "pbq_like_questions": 4,
+      "multiple_choice_questions": 1,
+      "multiple_response_questions": 0,
+      "pbq_style_questions": 4,
+      "pbq_match_questions": 0,
+      "terminal_sim_questions": 0,
+      "objective_sources": {
+        "explicit": 5
+      },
+      "question_prompts": [
+        "A technician completes a repair on a payroll workstation. Which final step best aligns with good customer service and operational process?",
+        "When speaking with a frustrated end user, which communication style is most appropriate?",
+        "A caller claims to be an executive and demands an immediate password reset for another employee account. What should the technician do first?",
+        "A technician needs to remote into a user's workstation to investigate an issue. What should happen before taking control of the desktop?",
+        "A malware cleanup is complete, and the user asks how to avoid the same problem in the future. Which follow-up action is the best fit?"
+      ]
+    }
+  ]
+}

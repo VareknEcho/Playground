@@ -1,0 +1,943 @@
+{
+  "generated_at_utc": "2026-03-31T00:14:17.691724+00:00",
+  "parameters": {
+    "sessions_per_mode": 10,
+    "base_seed": 1201202,
+    "top_n": 5
+  },
+  "reports": [
+    {
+      "track": "Core 1",
+      "mode_key": "drill",
+      "mode_label": "Quick Drill",
+      "sessions_simulated": 10,
+      "questions_per_session": 12,
+      "average_unique_objectives": 10.3,
+      "average_unique_domains": 5.0,
+      "average_interactive_questions": 4.5,
+      "average_pbq_like_questions": 3.8,
+      "average_difficulty_counts": {
+        "easy": 3.9,
+        "medium": 6.4,
+        "hard": 1.7
+      },
+      "average_domain_counts": {
+        "Hardware": 3.0,
+        "Hardware and Network Troubleshooting": 3.0,
+        "Mobile Devices": 2.0,
+        "Networking": 3.0,
+        "Virtualization and Cloud": 1.0
+      },
+      "weak_objectives": [
+        {
+          "objective": "220-1201 2.6: Configure basic wired and wireless SOHO networks",
+          "objective_id": "220-1201 2.6",
+          "objective_title": "Configure basic wired and wireless SOHO networks",
+          "weakness_score": 0.6667,
+          "occurrences": 0,
+          "average_per_session": 0.0,
+          "session_presence_rate": 0.0
+        },
+        {
+          "objective": "220-1201 3.3: Compare and contrast RAM characteristics",
+          "objective_id": "220-1201 3.3",
+          "objective_title": "Compare and contrast RAM characteristics",
+          "weakness_score": 0.4286,
+          "occurrences": 12,
+          "average_per_session": 1.2,
+          "session_presence_rate": 0.8
+        },
+        {
+          "objective": "220-1201 2.5: Compare and contrast common networking hardware devices",
+          "objective_id": "220-1201 2.5",
+          "objective_title": "Compare and contrast common networking hardware devices",
+          "weakness_score": 0.4,
+          "occurrences": 6,
+          "average_per_session": 0.6,
+          "session_presence_rate": 0.5
+        },
+        {
+          "objective": "220-1201 2.8: Explain networking tools and their purposes",
+          "objective_id": "220-1201 2.8",
+          "objective_title": "Explain networking tools and their purposes",
+          "weakness_score": 0.4,
+          "occurrences": 2,
+          "average_per_session": 0.2,
+          "session_presence_rate": 0.2
+        },
+        {
+          "objective": "220-1201 3.1: Compare and contrast display components and attributes",
+          "objective_id": "220-1201 3.1",
+          "objective_title": "Compare and contrast display components and attributes",
+          "weakness_score": 0.4,
+          "occurrences": 1,
+          "average_per_session": 0.1,
+          "session_presence_rate": 0.1
+        }
+      ],
+      "weak_objective_exposure": {
+        "average_questions_per_session": 2.1,
+        "average_share": 0.175,
+        "session_presence_rate": 0.9,
+        "hard_share_within_weak_objectives": 0.0476
+      },
+      "repeat_metrics": {
+        "question_repeat_rate": 0.5,
+        "objective_repeat_rate": 0.7833,
+        "average_question_overlap_with_previous_session": 0.1852,
+        "average_objective_overlap_with_previous_session": 0.5093
+      },
+      "top_repeated_objectives": [
+        {
+          "objective": "220-1201 2.4: Explain common network configuration concepts",
+          "objective_id": "220-1201 2.4",
+          "objective_title": "Explain common network configuration concepts",
+          "occurrences": 14,
+          "average_per_session": 1.4,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1201 3.3: Compare and contrast RAM characteristics",
+          "objective_id": "220-1201 3.3",
+          "objective_title": "Compare and contrast RAM characteristics",
+          "occurrences": 12,
+          "average_per_session": 1.2,
+          "session_presence_rate": 0.8
+        },
+        {
+          "objective": "220-1201 1.3: Configure basic mobile device network connectivity and provide application support",
+          "objective_id": "220-1201 1.3",
+          "objective_title": "Configure basic mobile device network connectivity and provide application support",
+          "occurrences": 9,
+          "average_per_session": 0.9,
+          "session_presence_rate": 0.8
+        },
+        {
+          "objective": "220-1201 1.2: Compare and contrast accessories and connectivity options for mobile devices",
+          "objective_id": "220-1201 1.2",
+          "objective_title": "Compare and contrast accessories and connectivity options for mobile devices",
+          "occurrences": 9,
+          "average_per_session": 0.9,
+          "session_presence_rate": 0.9
+        },
+        {
+          "objective": "220-1201 5.3: Troubleshoot video, projector, and display issues",
+          "objective_id": "220-1201 5.3",
+          "objective_title": "Troubleshoot video, projector, and display issues",
+          "occurrences": 8,
+          "average_per_session": 0.8,
+          "session_presence_rate": 0.6
+        }
+      ],
+      "top_repeated_questions": [
+        {
+          "question": "A technician needs to install memory in a desktop motherboard. What must match the board specifications?",
+          "occurrences": 6,
+          "average_per_session": 0.6,
+          "session_presence_rate": 0.6
+        },
+        {
+          "question": "A monitor flickers and reports an unsupported mode after a display adapter change. What should be adjusted first?",
+          "occurrences": 6,
+          "average_per_session": 0.6,
+          "session_presence_rate": 0.6
+        },
+        {
+          "question": "A user needs to share a smartphone's cellular internet connection with a laptop while traveling. Which feature should be enabled?",
+          "occurrences": 5,
+          "average_per_session": 0.5,
+          "session_presence_rate": 0.5
+        },
+        {
+          "question": "A technician must connect two switches in the same wiring closet at 2.5 Gbps using existing copper cabling. Which cable category is the safest minimum choice?",
+          "occurrences": 5,
+          "average_per_session": 0.5,
+          "session_presence_rate": 0.5
+        },
+        {
+          "question": "A technician needs to preserve a VM's state before installing a risky application update so it can be reverted quickly if needed. Which feature should be used?",
+          "occurrences": 5,
+          "average_per_session": 0.5,
+          "session_presence_rate": 0.5
+        }
+      ]
+    },
+    {
+      "track": "Core 1",
+      "mode_key": "study",
+      "mode_label": "Study Session",
+      "sessions_simulated": 10,
+      "questions_per_session": 25,
+      "average_unique_objectives": 17.1,
+      "average_unique_domains": 5.0,
+      "average_interactive_questions": 11.0,
+      "average_pbq_like_questions": 10.1,
+      "average_difficulty_counts": {
+        "easy": 6.3,
+        "medium": 10.5,
+        "hard": 8.2
+      },
+      "average_domain_counts": {
+        "Hardware": 6.0,
+        "Hardware and Network Troubleshooting": 7.0,
+        "Mobile Devices": 3.0,
+        "Networking": 6.0,
+        "Virtualization and Cloud": 3.0
+      },
+      "weak_objectives": [
+        {
+          "objective": "220-1201 2.6: Configure basic wired and wireless SOHO networks",
+          "objective_id": "220-1201 2.6",
+          "objective_title": "Configure basic wired and wireless SOHO networks",
+          "weakness_score": 0.6667,
+          "occurrences": 3,
+          "average_per_session": 0.3,
+          "session_presence_rate": 0.3
+        },
+        {
+          "objective": "220-1201 3.3: Compare and contrast RAM characteristics",
+          "objective_id": "220-1201 3.3",
+          "objective_title": "Compare and contrast RAM characteristics",
+          "weakness_score": 0.4286,
+          "occurrences": 13,
+          "average_per_session": 1.3,
+          "session_presence_rate": 0.9
+        },
+        {
+          "objective": "220-1201 2.5: Compare and contrast common networking hardware devices",
+          "objective_id": "220-1201 2.5",
+          "objective_title": "Compare and contrast common networking hardware devices",
+          "weakness_score": 0.4,
+          "occurrences": 9,
+          "average_per_session": 0.9,
+          "session_presence_rate": 0.6
+        },
+        {
+          "objective": "220-1201 2.8: Explain networking tools and their purposes",
+          "objective_id": "220-1201 2.8",
+          "objective_title": "Explain networking tools and their purposes",
+          "weakness_score": 0.4,
+          "occurrences": 1,
+          "average_per_session": 0.1,
+          "session_presence_rate": 0.1
+        },
+        {
+          "objective": "220-1201 3.1: Compare and contrast display components and attributes",
+          "objective_id": "220-1201 3.1",
+          "objective_title": "Compare and contrast display components and attributes",
+          "weakness_score": 0.4,
+          "occurrences": 5,
+          "average_per_session": 0.5,
+          "session_presence_rate": 0.5
+        }
+      ],
+      "weak_objective_exposure": {
+        "average_questions_per_session": 3.1,
+        "average_share": 0.124,
+        "session_presence_rate": 1.0,
+        "hard_share_within_weak_objectives": 0.2258
+      },
+      "repeat_metrics": {
+        "question_repeat_rate": 0.592,
+        "objective_repeat_rate": 0.888,
+        "average_question_overlap_with_previous_session": 0.2844,
+        "average_objective_overlap_with_previous_session": 0.6953
+      },
+      "top_repeated_objectives": [
+        {
+          "objective": "220-1201 2.4: Explain common network configuration concepts",
+          "objective_id": "220-1201 2.4",
+          "objective_title": "Explain common network configuration concepts",
+          "occurrences": 26,
+          "average_per_session": 2.6,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1201 1.3: Configure basic mobile device network connectivity and provide application support",
+          "objective_id": "220-1201 1.3",
+          "objective_title": "Configure basic mobile device network connectivity and provide application support",
+          "occurrences": 18,
+          "average_per_session": 1.8,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1201 4.1: Explain virtualization concepts",
+          "objective_id": "220-1201 4.1",
+          "objective_title": "Explain virtualization concepts",
+          "occurrences": 17,
+          "average_per_session": 1.7,
+          "session_presence_rate": 0.9
+        },
+        {
+          "objective": "220-1201 5.6: Troubleshoot common wired and wireless network issues",
+          "objective_id": "220-1201 5.6",
+          "objective_title": "Troubleshoot common wired and wireless network issues",
+          "occurrences": 17,
+          "average_per_session": 1.7,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1201 3.4: Compare and contrast storage devices",
+          "objective_id": "220-1201 3.4",
+          "objective_title": "Compare and contrast storage devices",
+          "occurrences": 14,
+          "average_per_session": 1.4,
+          "session_presence_rate": 0.9
+        }
+      ],
+      "top_repeated_questions": [
+        {
+          "question": "A technician must install redundant storage that can survive one failed disk and provides good read performance. Which RAID level is the most direct fit?",
+          "occurrences": 8,
+          "average_per_session": 0.8,
+          "session_presence_rate": 0.8
+        },
+        {
+          "question": "A phone was dropped and now shows 'No SIM' while Wi-Fi still works. What should be checked first?",
+          "occurrences": 8,
+          "average_per_session": 0.8,
+          "session_presence_rate": 0.8
+        },
+        {
+          "question": "A technician needs to preserve a VM's state before installing a risky application update so it can be reverted quickly if needed. Which feature should be used?",
+          "occurrences": 7,
+          "average_per_session": 0.7,
+          "session_presence_rate": 0.7
+        },
+        {
+          "question": "Which troubleshooting methodology step comes immediately after identifying the problem?",
+          "occurrences": 6,
+          "average_per_session": 0.6,
+          "session_presence_rate": 0.6
+        },
+        {
+          "question": "Which subnet mask corresponds to a /26 IPv4 network?",
+          "occurrences": 6,
+          "average_per_session": 0.6,
+          "session_presence_rate": 0.6
+        }
+      ]
+    },
+    {
+      "track": "Core 1",
+      "mode_key": "mock",
+      "mode_label": "Mock Exam",
+      "sessions_simulated": 10,
+      "questions_per_session": 90,
+      "average_unique_objectives": 27.1,
+      "average_unique_domains": 5.0,
+      "average_interactive_questions": 41.4,
+      "average_pbq_like_questions": 37.3,
+      "average_difficulty_counts": {
+        "easy": 26.2,
+        "medium": 19.7,
+        "hard": 44.1
+      },
+      "average_domain_counts": {
+        "Hardware": 23.0,
+        "Hardware and Network Troubleshooting": 24.0,
+        "Mobile Devices": 11.0,
+        "Networking": 22.0,
+        "Virtualization and Cloud": 10.0
+      },
+      "weak_objectives": [
+        {
+          "objective": "220-1201 2.6: Configure basic wired and wireless SOHO networks",
+          "objective_id": "220-1201 2.6",
+          "objective_title": "Configure basic wired and wireless SOHO networks",
+          "weakness_score": 0.6667,
+          "occurrences": 20,
+          "average_per_session": 2.0,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1201 3.3: Compare and contrast RAM characteristics",
+          "objective_id": "220-1201 3.3",
+          "objective_title": "Compare and contrast RAM characteristics",
+          "weakness_score": 0.4286,
+          "occurrences": 28,
+          "average_per_session": 2.8,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1201 2.5: Compare and contrast common networking hardware devices",
+          "objective_id": "220-1201 2.5",
+          "objective_title": "Compare and contrast common networking hardware devices",
+          "weakness_score": 0.4,
+          "occurrences": 20,
+          "average_per_session": 2.0,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1201 2.8: Explain networking tools and their purposes",
+          "objective_id": "220-1201 2.8",
+          "objective_title": "Explain networking tools and their purposes",
+          "weakness_score": 0.4,
+          "occurrences": 12,
+          "average_per_session": 1.2,
+          "session_presence_rate": 0.9
+        },
+        {
+          "objective": "220-1201 3.1: Compare and contrast display components and attributes",
+          "objective_id": "220-1201 3.1",
+          "objective_title": "Compare and contrast display components and attributes",
+          "weakness_score": 0.4,
+          "occurrences": 29,
+          "average_per_session": 2.9,
+          "session_presence_rate": 1.0
+        }
+      ],
+      "weak_objective_exposure": {
+        "average_questions_per_session": 10.9,
+        "average_share": 0.1211,
+        "session_presence_rate": 1.0,
+        "hard_share_within_weak_objectives": 0.4954
+      },
+      "repeat_metrics": {
+        "question_repeat_rate": 0.8444,
+        "objective_repeat_rate": 0.9689,
+        "average_question_overlap_with_previous_session": 0.621,
+        "average_objective_overlap_with_previous_session": 0.9675
+      },
+      "top_repeated_objectives": [
+        {
+          "objective": "220-1201 2.4: Explain common network configuration concepts",
+          "objective_id": "220-1201 2.4",
+          "objective_title": "Explain common network configuration concepts",
+          "occurrences": 74,
+          "average_per_session": 7.4,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1201 1.3: Configure basic mobile device network connectivity and provide application support",
+          "objective_id": "220-1201 1.3",
+          "objective_title": "Configure basic mobile device network connectivity and provide application support",
+          "occurrences": 66,
+          "average_per_session": 6.6,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1201 5.6: Troubleshoot common wired and wireless network issues",
+          "objective_id": "220-1201 5.6",
+          "objective_title": "Troubleshoot common wired and wireless network issues",
+          "occurrences": 62,
+          "average_per_session": 6.2,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1201 4.2: Summarize cloud computing concepts",
+          "objective_id": "220-1201 4.2",
+          "objective_title": "Summarize cloud computing concepts",
+          "occurrences": 60,
+          "average_per_session": 6.0,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1201 3.5: Install and configure motherboards, CPUs, and add-on cards",
+          "objective_id": "220-1201 3.5",
+          "objective_title": "Install and configure motherboards, CPUs, and add-on cards",
+          "occurrences": 49,
+          "average_per_session": 4.9,
+          "session_presence_rate": 1.0
+        }
+      ],
+      "top_repeated_questions": [
+        {
+          "question": "Which troubleshooting methodology step comes immediately after identifying the problem?",
+          "occurrences": 9,
+          "average_per_session": 0.9,
+          "session_presence_rate": 0.9
+        },
+        {
+          "question": "Which technology allows multiple private IPv4 hosts to share one public address when accessing the internet?",
+          "occurrences": 9,
+          "average_per_session": 0.9,
+          "session_presence_rate": 0.9
+        },
+        {
+          "question": "A laser printer is producing ghosted images on the page. Which component is commonly involved?",
+          "occurrences": 9,
+          "average_per_session": 0.9,
+          "session_presence_rate": 0.9
+        },
+        {
+          "question": "Which technology allows a mobile carrier line to be activated without inserting a physical SIM card?",
+          "occurrences": 9,
+          "average_per_session": 0.9,
+          "session_presence_rate": 0.9
+        },
+        {
+          "question": "A technician must connect two switches in the same wiring closet at 2.5 Gbps using existing copper cabling. Which cable category is the safest minimum choice?",
+          "occurrences": 9,
+          "average_per_session": 0.9,
+          "session_presence_rate": 0.9
+        }
+      ]
+    },
+    {
+      "track": "Core 2",
+      "mode_key": "drill",
+      "mode_label": "Quick Drill",
+      "sessions_simulated": 10,
+      "questions_per_session": 12,
+      "average_unique_objectives": 9.0,
+      "average_unique_domains": 4.0,
+      "average_interactive_questions": 6.6,
+      "average_pbq_like_questions": 5.2,
+      "average_difficulty_counts": {
+        "easy": 1.4,
+        "medium": 9.0,
+        "hard": 1.6
+      },
+      "average_domain_counts": {
+        "Operating Systems": 3.0,
+        "Operational Procedures": 2.0,
+        "Security": 4.0,
+        "Software Troubleshooting": 3.0
+      },
+      "weak_objectives": [
+        {
+          "objective": "220-1202 2.1: Explain common security concepts",
+          "objective_id": "220-1202 2.1",
+          "objective_title": "Explain common security concepts",
+          "weakness_score": 0.4286,
+          "occurrences": 16,
+          "average_per_session": 1.6,
+          "session_presence_rate": 0.8
+        },
+        {
+          "objective": "220-1202 1.5: Use common support tools and commands in Linux and scripting",
+          "objective_id": "220-1202 1.5",
+          "objective_title": "Use common support tools and commands in Linux and scripting",
+          "weakness_score": 0.4,
+          "occurrences": 6,
+          "average_per_session": 0.6,
+          "session_presence_rate": 0.5
+        },
+        {
+          "objective": "220-1202 2.10: Apply security settings on SOHO wireless and wired networks",
+          "objective_id": "220-1202 2.10",
+          "objective_title": "Apply security settings on SOHO wireless and wired networks",
+          "weakness_score": 0.4,
+          "occurrences": 4,
+          "average_per_session": 0.4,
+          "session_presence_rate": 0.4
+        },
+        {
+          "objective": "220-1202 1.3: Use the appropriate Microsoft Windows settings and features",
+          "objective_id": "220-1202 1.3",
+          "objective_title": "Use the appropriate Microsoft Windows settings and features",
+          "weakness_score": 0.2,
+          "occurrences": 3,
+          "average_per_session": 0.3,
+          "session_presence_rate": 0.3
+        },
+        {
+          "objective": "220-1202 1.4: Use common support tools and commands in macOS",
+          "objective_id": "220-1202 1.4",
+          "objective_title": "Use common support tools and commands in macOS",
+          "weakness_score": 0.2,
+          "occurrences": 8,
+          "average_per_session": 0.8,
+          "session_presence_rate": 0.5
+        }
+      ],
+      "weak_objective_exposure": {
+        "average_questions_per_session": 3.7,
+        "average_share": 0.3083,
+        "session_presence_rate": 1.0,
+        "hard_share_within_weak_objectives": 0.0811
+      },
+      "repeat_metrics": {
+        "question_repeat_rate": 0.5083,
+        "objective_repeat_rate": 0.8167,
+        "average_question_overlap_with_previous_session": 0.2315,
+        "average_objective_overlap_with_previous_session": 0.5043
+      },
+      "top_repeated_objectives": [
+        {
+          "objective": "220-1202 3.1: Troubleshoot common Windows OS issues",
+          "objective_id": "220-1202 3.1",
+          "objective_title": "Troubleshoot common Windows OS issues",
+          "occurrences": 19,
+          "average_per_session": 1.9,
+          "session_presence_rate": 0.9
+        },
+        {
+          "objective": "220-1202 2.1: Explain common security concepts",
+          "objective_id": "220-1202 2.1",
+          "objective_title": "Explain common security concepts",
+          "occurrences": 16,
+          "average_per_session": 1.6,
+          "session_presence_rate": 0.8
+        },
+        {
+          "objective": "220-1202 3.3: Troubleshoot common mobile OS and application security issues",
+          "objective_id": "220-1202 3.3",
+          "objective_title": "Troubleshoot common mobile OS and application security issues",
+          "occurrences": 10,
+          "average_per_session": 1.0,
+          "session_presence_rate": 0.7
+        },
+        {
+          "objective": "220-1202 1.6: Configure and manage Microsoft Windows",
+          "objective_id": "220-1202 1.6",
+          "objective_title": "Configure and manage Microsoft Windows",
+          "occurrences": 8,
+          "average_per_session": 0.8,
+          "session_presence_rate": 0.7
+        },
+        {
+          "objective": "220-1202 1.4: Use common support tools and commands in macOS",
+          "objective_id": "220-1202 1.4",
+          "objective_title": "Use common support tools and commands in macOS",
+          "occurrences": 8,
+          "average_per_session": 0.8,
+          "session_presence_rate": 0.5
+        }
+      ],
+      "top_repeated_questions": [
+        {
+          "question": "Which signs suggest a mobile device may have a malicious or policy-violating app installed?",
+          "occurrences": 7,
+          "average_per_session": 0.7,
+          "session_presence_rate": 0.7
+        },
+        {
+          "question": "After an operating system update, a legacy application will not launch on one Windows 11 workstation. Which action is a reasonable next step before reinstalling the OS?",
+          "occurrences": 7,
+          "average_per_session": 0.7,
+          "session_presence_rate": 0.7
+        },
+        {
+          "question": "A business laptop must join an Active Directory domain, but it is running a Windows edition that does not support domain join. Which edition upgrade is the most direct fix?",
+          "occurrences": 5,
+          "average_per_session": 0.5,
+          "session_presence_rate": 0.5
+        },
+        {
+          "question": "Which Linux or macOS command prints the current working directory?",
+          "occurrences": 4,
+          "average_per_session": 0.4,
+          "session_presence_rate": 0.4
+        },
+        {
+          "question": "An email client appears connected, but no new mail arrives because the application is set to 'Work Offline.' What should be changed?",
+          "occurrences": 4,
+          "average_per_session": 0.4,
+          "session_presence_rate": 0.4
+        }
+      ]
+    },
+    {
+      "track": "Core 2",
+      "mode_key": "study",
+      "mode_label": "Study Session",
+      "sessions_simulated": 10,
+      "questions_per_session": 25,
+      "average_unique_objectives": 14.6,
+      "average_unique_domains": 4.0,
+      "average_interactive_questions": 12.5,
+      "average_pbq_like_questions": 9.9,
+      "average_difficulty_counts": {
+        "easy": 3.7,
+        "medium": 13.5,
+        "hard": 7.8
+      },
+      "average_domain_counts": {
+        "Operating Systems": 7.0,
+        "Operational Procedures": 5.0,
+        "Security": 7.0,
+        "Software Troubleshooting": 6.0
+      },
+      "weak_objectives": [
+        {
+          "objective": "220-1202 2.1: Explain common security concepts",
+          "objective_id": "220-1202 2.1",
+          "objective_title": "Explain common security concepts",
+          "weakness_score": 0.4286,
+          "occurrences": 32,
+          "average_per_session": 3.2,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1202 1.5: Use common support tools and commands in Linux and scripting",
+          "objective_id": "220-1202 1.5",
+          "objective_title": "Use common support tools and commands in Linux and scripting",
+          "weakness_score": 0.4,
+          "occurrences": 9,
+          "average_per_session": 0.9,
+          "session_presence_rate": 0.8
+        },
+        {
+          "objective": "220-1202 2.10: Apply security settings on SOHO wireless and wired networks",
+          "objective_id": "220-1202 2.10",
+          "objective_title": "Apply security settings on SOHO wireless and wired networks",
+          "weakness_score": 0.4,
+          "occurrences": 10,
+          "average_per_session": 1.0,
+          "session_presence_rate": 0.7
+        },
+        {
+          "objective": "220-1202 1.3: Use the appropriate Microsoft Windows settings and features",
+          "objective_id": "220-1202 1.3",
+          "objective_title": "Use the appropriate Microsoft Windows settings and features",
+          "weakness_score": 0.2,
+          "occurrences": 13,
+          "average_per_session": 1.3,
+          "session_presence_rate": 0.8
+        },
+        {
+          "objective": "220-1202 1.4: Use common support tools and commands in macOS",
+          "objective_id": "220-1202 1.4",
+          "objective_title": "Use common support tools and commands in macOS",
+          "weakness_score": 0.2,
+          "occurrences": 12,
+          "average_per_session": 1.2,
+          "session_presence_rate": 0.8
+        }
+      ],
+      "weak_objective_exposure": {
+        "average_questions_per_session": 7.6,
+        "average_share": 0.304,
+        "session_presence_rate": 1.0,
+        "hard_share_within_weak_objectives": 0.2237
+      },
+      "repeat_metrics": {
+        "question_repeat_rate": 0.556,
+        "objective_repeat_rate": 0.912,
+        "average_question_overlap_with_previous_session": 0.2222,
+        "average_objective_overlap_with_previous_session": 0.7289
+      },
+      "top_repeated_objectives": [
+        {
+          "objective": "220-1202 3.1: Troubleshoot common Windows OS issues",
+          "objective_id": "220-1202 3.1",
+          "objective_title": "Troubleshoot common Windows OS issues",
+          "occurrences": 35,
+          "average_per_session": 3.5,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1202 2.1: Explain common security concepts",
+          "objective_id": "220-1202 2.1",
+          "objective_title": "Explain common security concepts",
+          "occurrences": 32,
+          "average_per_session": 3.2,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1202 4.4: Summarize common safety procedures and environmental impacts",
+          "objective_id": "220-1202 4.4",
+          "objective_title": "Summarize common safety procedures and environmental impacts",
+          "occurrences": 17,
+          "average_per_session": 1.7,
+          "session_presence_rate": 0.7
+        },
+        {
+          "objective": "220-1202 1.2: Explain Windows features and tools",
+          "objective_id": "220-1202 1.2",
+          "objective_title": "Explain Windows features and tools",
+          "occurrences": 17,
+          "average_per_session": 1.7,
+          "session_presence_rate": 0.8
+        },
+        {
+          "objective": "220-1202 1.6: Configure and manage Microsoft Windows",
+          "objective_id": "220-1202 1.6",
+          "objective_title": "Configure and manage Microsoft Windows",
+          "occurrences": 13,
+          "average_per_session": 1.3,
+          "session_presence_rate": 0.8
+        }
+      ],
+      "top_repeated_questions": [
+        {
+          "question": "Which are common desktop or client file systems across major operating systems?",
+          "occurrences": 7,
+          "average_per_session": 0.7,
+          "session_presence_rate": 0.7
+        },
+        {
+          "question": "A smart card used for logon is an example of which authentication factor?",
+          "occurrences": 6,
+          "average_per_session": 0.6,
+          "session_presence_rate": 0.6
+        },
+        {
+          "question": "Which Linux command is primarily used to change file or directory permissions?",
+          "occurrences": 5,
+          "average_per_session": 0.5,
+          "session_presence_rate": 0.5
+        },
+        {
+          "question": "Which are examples of technical security controls?",
+          "occurrences": 5,
+          "average_per_session": 0.5,
+          "session_presence_rate": 0.5
+        },
+        {
+          "question": "An email client appears connected, but no new mail arrives because the application is set to 'Work Offline.' What should be changed?",
+          "occurrences": 5,
+          "average_per_session": 0.5,
+          "session_presence_rate": 0.5
+        }
+      ]
+    },
+    {
+      "track": "Core 2",
+      "mode_key": "mock",
+      "mode_label": "Mock Exam",
+      "sessions_simulated": 10,
+      "questions_per_session": 90,
+      "average_unique_objectives": 23.3,
+      "average_unique_domains": 4.0,
+      "average_interactive_questions": 48.1,
+      "average_pbq_like_questions": 41.0,
+      "average_difficulty_counts": {
+        "easy": 13.8,
+        "medium": 33.2,
+        "hard": 43.0
+      },
+      "average_domain_counts": {
+        "Operating Systems": 25.0,
+        "Operational Procedures": 18.0,
+        "Security": 27.0,
+        "Software Troubleshooting": 20.0
+      },
+      "weak_objectives": [
+        {
+          "objective": "220-1202 2.1: Explain common security concepts",
+          "objective_id": "220-1202 2.1",
+          "objective_title": "Explain common security concepts",
+          "weakness_score": 0.4286,
+          "occurrences": 88,
+          "average_per_session": 8.8,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1202 1.5: Use common support tools and commands in Linux and scripting",
+          "objective_id": "220-1202 1.5",
+          "objective_title": "Use common support tools and commands in Linux and scripting",
+          "weakness_score": 0.4,
+          "occurrences": 30,
+          "average_per_session": 3.0,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1202 2.10: Apply security settings on SOHO wireless and wired networks",
+          "objective_id": "220-1202 2.10",
+          "objective_title": "Apply security settings on SOHO wireless and wired networks",
+          "weakness_score": 0.4,
+          "occurrences": 43,
+          "average_per_session": 4.3,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1202 1.3: Use the appropriate Microsoft Windows settings and features",
+          "objective_id": "220-1202 1.3",
+          "objective_title": "Use the appropriate Microsoft Windows settings and features",
+          "weakness_score": 0.2,
+          "occurrences": 35,
+          "average_per_session": 3.5,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1202 1.4: Use common support tools and commands in macOS",
+          "objective_id": "220-1202 1.4",
+          "objective_title": "Use common support tools and commands in macOS",
+          "weakness_score": 0.2,
+          "occurrences": 61,
+          "average_per_session": 6.1,
+          "session_presence_rate": 1.0
+        }
+      ],
+      "weak_objective_exposure": {
+        "average_questions_per_session": 25.7,
+        "average_share": 0.2856,
+        "session_presence_rate": 1.0,
+        "hard_share_within_weak_objectives": 0.4319
+      },
+      "repeat_metrics": {
+        "question_repeat_rate": 0.8178,
+        "objective_repeat_rate": 0.9722,
+        "average_question_overlap_with_previous_session": 0.5086,
+        "average_objective_overlap_with_previous_session": 0.9626
+      },
+      "top_repeated_objectives": [
+        {
+          "objective": "220-1202 3.1: Troubleshoot common Windows OS issues",
+          "objective_id": "220-1202 3.1",
+          "objective_title": "Troubleshoot common Windows OS issues",
+          "occurrences": 106,
+          "average_per_session": 10.6,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1202 2.1: Explain common security concepts",
+          "objective_id": "220-1202 2.1",
+          "objective_title": "Explain common security concepts",
+          "occurrences": 88,
+          "average_per_session": 8.8,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1202 1.2: Explain Windows features and tools",
+          "objective_id": "220-1202 1.2",
+          "objective_title": "Explain Windows features and tools",
+          "occurrences": 75,
+          "average_per_session": 7.5,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1202 1.4: Use common support tools and commands in macOS",
+          "objective_id": "220-1202 1.4",
+          "objective_title": "Use common support tools and commands in macOS",
+          "occurrences": 61,
+          "average_per_session": 6.1,
+          "session_presence_rate": 1.0
+        },
+        {
+          "objective": "220-1202 4.1: Implement best practices for documentation and support information management",
+          "objective_id": "220-1202 4.1",
+          "objective_title": "Implement best practices for documentation and support information management",
+          "occurrences": 48,
+          "average_per_session": 4.8,
+          "session_presence_rate": 1.0
+        }
+      ],
+      "top_repeated_questions": [
+        {
+          "question": "Which are common desktop or client file systems across major operating systems?",
+          "occurrences": 10,
+          "average_per_session": 1.0,
+          "session_presence_rate": 1.0
+        },
+        {
+          "question": "Which Linux command is primarily used to change file or directory permissions?",
+          "occurrences": 10,
+          "average_per_session": 1.0,
+          "session_presence_rate": 1.0
+        },
+        {
+          "question": "After an operating system update, a legacy application will not launch on one Windows 11 workstation. Which action is a reasonable next step before reinstalling the OS?",
+          "occurrences": 9,
+          "average_per_session": 0.9,
+          "session_presence_rate": 0.9
+        },
+        {
+          "question": "Which Windows utility is commonly used to create, delete, and extend disk partitions through a graphical interface?",
+          "occurrences": 9,
+          "average_per_session": 0.9,
+          "session_presence_rate": 0.9
+        },
+        {
+          "question": "Which Linux or macOS command prints the current working directory?",
+          "occurrences": 9,
+          "average_per_session": 0.9,
+          "session_presence_rate": 0.9
+        }
+      ]
+    }
+  ]
+}

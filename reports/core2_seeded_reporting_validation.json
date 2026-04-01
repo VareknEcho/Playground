@@ -1,0 +1,1007 @@
+{
+  "generated_at_utc": "2026-04-01T01:43:59.308894+00:00",
+  "seed": 1202202,
+  "validation_progress_path": "C:\\Users\\Brandon\\AppData\\Local\\Temp\\core2_seeded_validation_ae99gi37\\user_progress.json",
+  "real_progress_path": "C:\\Users\\Brandon\\AppData\\Roaming\\APlusTrainer\\user_progress.json",
+  "seeded_history": [
+    {
+      "timestamp": "2026-03-10T14:00:00Z",
+      "core": "Core 2",
+      "series_code": "220-1202",
+      "mode_key": "study",
+      "mode_label": "Study Session",
+      "question_count": 17,
+      "score_percentage": 53,
+      "objective_mastery_percentage": 47,
+      "interactive_count": 7,
+      "interactive_percentage": 44,
+      "pbq_like_count": 3,
+      "pbq_like_percentage": 25,
+      "objective_results": {
+        "220-1202 3.1: Troubleshoot common Windows OS issues": {
+          "objective_id": "220-1202 3.1",
+          "objective_title": "Troubleshoot common Windows OS issues",
+          "points": 1.0,
+          "total": 4,
+          "interactive": 2,
+          "pbq_like": 1,
+          "percentage": 25
+        },
+        "220-1202 2.8: Apply common methods for securing mobile devices": {
+          "objective_id": "220-1202 2.8",
+          "objective_title": "Apply common methods for securing mobile devices",
+          "points": 0.0,
+          "total": 1,
+          "interactive": 1,
+          "pbq_like": 1,
+          "percentage": 0
+        },
+        "220-1202 1.4: Use common support tools and commands in macOS": {
+          "objective_id": "220-1202 1.4",
+          "objective_title": "Use common support tools and commands in macOS",
+          "points": 1.0,
+          "total": 2,
+          "interactive": 1,
+          "pbq_like": 1,
+          "percentage": 50
+        },
+        "220-1202 2.1: Explain common security concepts": {
+          "objective_id": "220-1202 2.1",
+          "objective_title": "Explain common security concepts",
+          "points": 3.0,
+          "total": 4,
+          "interactive": 1,
+          "pbq_like": 0,
+          "percentage": 75
+        },
+        "220-1202 1.2: Explain Windows features and tools": {
+          "objective_id": "220-1202 1.2",
+          "objective_title": "Explain Windows features and tools",
+          "points": 2.0,
+          "total": 3,
+          "interactive": 1,
+          "pbq_like": 0,
+          "percentage": 67
+        },
+        "220-1202 4.5: Explain prohibited content, privacy, licensing, and policy concepts": {
+          "objective_id": "220-1202 4.5",
+          "objective_title": "Explain prohibited content, privacy, licensing, and policy concepts",
+          "points": 2.0,
+          "total": 3,
+          "interactive": 1,
+          "pbq_like": 0,
+          "percentage": 67
+        }
+      }
+    },
+    {
+      "timestamp": "2026-03-12T14:00:00Z",
+      "core": "Core 2",
+      "series_code": "220-1202",
+      "mode_key": "drill",
+      "mode_label": "Quick Drill",
+      "question_count": 14,
+      "score_percentage": 64,
+      "objective_mastery_percentage": 63,
+      "interactive_count": 5,
+      "interactive_percentage": 63,
+      "pbq_like_count": 2,
+      "pbq_like_percentage": 42,
+      "objective_results": {
+        "220-1202 3.1: Troubleshoot common Windows OS issues": {
+          "objective_id": "220-1202 3.1",
+          "objective_title": "Troubleshoot common Windows OS issues",
+          "points": 1.0,
+          "total": 3,
+          "interactive": 1,
+          "pbq_like": 1,
+          "percentage": 33
+        },
+        "220-1202 1.4: Use common support tools and commands in macOS": {
+          "objective_id": "220-1202 1.4",
+          "objective_title": "Use common support tools and commands in macOS",
+          "points": 1.0,
+          "total": 2,
+          "interactive": 1,
+          "pbq_like": 1,
+          "percentage": 50
+        },
+        "220-1202 2.1: Explain common security concepts": {
+          "objective_id": "220-1202 2.1",
+          "objective_title": "Explain common security concepts",
+          "points": 3.0,
+          "total": 3,
+          "interactive": 1,
+          "pbq_like": 0,
+          "percentage": 100
+        },
+        "220-1202 1.2: Explain Windows features and tools": {
+          "objective_id": "220-1202 1.2",
+          "objective_title": "Explain Windows features and tools",
+          "points": 2.0,
+          "total": 3,
+          "interactive": 1,
+          "pbq_like": 0,
+          "percentage": 67
+        },
+        "220-1202 4.5: Explain prohibited content, privacy, licensing, and policy concepts": {
+          "objective_id": "220-1202 4.5",
+          "objective_title": "Explain prohibited content, privacy, licensing, and policy concepts",
+          "points": 2.0,
+          "total": 3,
+          "interactive": 1,
+          "pbq_like": 0,
+          "percentage": 67
+        }
+      }
+    },
+    {
+      "timestamp": "2026-03-14T14:00:00Z",
+      "core": "Core 2",
+      "series_code": "220-1202",
+      "mode_key": "study",
+      "mode_label": "Study Session",
+      "question_count": 18,
+      "score_percentage": 61,
+      "objective_mastery_percentage": 54,
+      "interactive_count": 7,
+      "interactive_percentage": 54,
+      "pbq_like_count": 3,
+      "pbq_like_percentage": 39,
+      "objective_results": {
+        "220-1202 3.1: Troubleshoot common Windows OS issues": {
+          "objective_id": "220-1202 3.1",
+          "objective_title": "Troubleshoot common Windows OS issues",
+          "points": 2.0,
+          "total": 4,
+          "interactive": 2,
+          "pbq_like": 1,
+          "percentage": 50
+        },
+        "220-1202 2.8: Apply common methods for securing mobile devices": {
+          "objective_id": "220-1202 2.8",
+          "objective_title": "Apply common methods for securing mobile devices",
+          "points": 0.0,
+          "total": 1,
+          "interactive": 1,
+          "pbq_like": 1,
+          "percentage": 0
+        },
+        "220-1202 1.4: Use common support tools and commands in macOS": {
+          "objective_id": "220-1202 1.4",
+          "objective_title": "Use common support tools and commands in macOS",
+          "points": 2.0,
+          "total": 3,
+          "interactive": 1,
+          "pbq_like": 1,
+          "percentage": 67
+        },
+        "220-1202 2.1: Explain common security concepts": {
+          "objective_id": "220-1202 2.1",
+          "objective_title": "Explain common security concepts",
+          "points": 3.0,
+          "total": 4,
+          "interactive": 1,
+          "pbq_like": 0,
+          "percentage": 75
+        },
+        "220-1202 1.2: Explain Windows features and tools": {
+          "objective_id": "220-1202 1.2",
+          "objective_title": "Explain Windows features and tools",
+          "points": 2.0,
+          "total": 3,
+          "interactive": 1,
+          "pbq_like": 0,
+          "percentage": 67
+        },
+        "220-1202 4.5: Explain prohibited content, privacy, licensing, and policy concepts": {
+          "objective_id": "220-1202 4.5",
+          "objective_title": "Explain prohibited content, privacy, licensing, and policy concepts",
+          "points": 2.0,
+          "total": 3,
+          "interactive": 1,
+          "pbq_like": 0,
+          "percentage": 67
+        }
+      }
+    },
+    {
+      "timestamp": "2026-03-16T14:00:00Z",
+      "core": "Core 2",
+      "series_code": "220-1202",
+      "mode_key": "study",
+      "mode_label": "Study Session",
+      "question_count": 17,
+      "score_percentage": 71,
+      "objective_mastery_percentage": 68,
+      "interactive_count": 7,
+      "interactive_percentage": 67,
+      "pbq_like_count": 2,
+      "pbq_like_percentage": 62,
+      "objective_results": {
+        "220-1202 3.1: Troubleshoot common Windows OS issues": {
+          "objective_id": "220-1202 3.1",
+          "objective_title": "Troubleshoot common Windows OS issues",
+          "points": 2.0,
+          "total": 4,
+          "interactive": 2,
+          "pbq_like": 1,
+          "percentage": 50
+        },
+        "220-1202 1.4: Use common support tools and commands in macOS": {
+          "objective_id": "220-1202 1.4",
+          "objective_title": "Use common support tools and commands in macOS",
+          "points": 3.0,
+          "total": 4,
+          "interactive": 2,
+          "pbq_like": 1,
+          "percentage": 75
+        },
+        "220-1202 2.1: Explain common security concepts": {
+          "objective_id": "220-1202 2.1",
+          "objective_title": "Explain common security concepts",
+          "points": 4.0,
+          "total": 4,
+          "interactive": 1,
+          "pbq_like": 0,
+          "percentage": 100
+        },
+        "220-1202 1.2: Explain Windows features and tools": {
+          "objective_id": "220-1202 1.2",
+          "objective_title": "Explain Windows features and tools",
+          "points": 2.0,
+          "total": 3,
+          "interactive": 1,
+          "pbq_like": 0,
+          "percentage": 67
+        },
+        "220-1202 4.5: Explain prohibited content, privacy, licensing, and policy concepts": {
+          "objective_id": "220-1202 4.5",
+          "objective_title": "Explain prohibited content, privacy, licensing, and policy concepts",
+          "points": 1.0,
+          "total": 2,
+          "interactive": 1,
+          "pbq_like": 0,
+          "percentage": 50
+        }
+      }
+    },
+    {
+      "timestamp": "2026-03-18T14:00:00Z",
+      "core": "Core 2",
+      "series_code": "220-1202",
+      "mode_key": "mock",
+      "mode_label": "Mock Exam",
+      "question_count": 19,
+      "score_percentage": 74,
+      "objective_mastery_percentage": 73,
+      "interactive_count": 7,
+      "interactive_percentage": 72,
+      "pbq_like_count": 2,
+      "pbq_like_percentage": 70,
+      "objective_results": {
+        "220-1202 3.1: Troubleshoot common Windows OS issues": {
+          "objective_id": "220-1202 3.1",
+          "objective_title": "Troubleshoot common Windows OS issues",
+          "points": 2.0,
+          "total": 5,
+          "interactive": 2,
+          "pbq_like": 1,
+          "percentage": 40
+        },
+        "220-1202 1.4: Use common support tools and commands in macOS": {
+          "objective_id": "220-1202 1.4",
+          "objective_title": "Use common support tools and commands in macOS",
+          "points": 4.0,
+          "total": 4,
+          "interactive": 2,
+          "pbq_like": 1,
+          "percentage": 100
+        },
+        "220-1202 2.1: Explain common security concepts": {
+          "objective_id": "220-1202 2.1",
+          "objective_title": "Explain common security concepts",
+          "points": 4.0,
+          "total": 4,
+          "interactive": 1,
+          "pbq_like": 0,
+          "percentage": 100
+        },
+        "220-1202 1.2: Explain Windows features and tools": {
+          "objective_id": "220-1202 1.2",
+          "objective_title": "Explain Windows features and tools",
+          "points": 3.0,
+          "total": 4,
+          "interactive": 1,
+          "pbq_like": 0,
+          "percentage": 75
+        },
+        "220-1202 4.5: Explain prohibited content, privacy, licensing, and policy concepts": {
+          "objective_id": "220-1202 4.5",
+          "objective_title": "Explain prohibited content, privacy, licensing, and policy concepts",
+          "points": 1.0,
+          "total": 2,
+          "interactive": 1,
+          "pbq_like": 0,
+          "percentage": 50
+        }
+      }
+    }
+  ],
+  "simulated_sessions": [
+    {
+      "mode": "drill",
+      "question_count": 12,
+      "score_percentage": 83,
+      "top_objectives": [
+        [
+          "220-1202 1.2",
+          2
+        ],
+        [
+          "220-1202 2.4",
+          2
+        ],
+        [
+          "220-1202 3.1",
+          2
+        ],
+        [
+          "220-1202 4.5",
+          2
+        ],
+        [
+          "220-1202 1.4",
+          1
+        ]
+      ]
+    },
+    {
+      "mode": "drill",
+      "question_count": 12,
+      "score_percentage": 67,
+      "top_objectives": [
+        [
+          "220-1202 3.1",
+          3
+        ],
+        [
+          "220-1202 1.2",
+          2
+        ],
+        [
+          "220-1202 1.6",
+          1
+        ],
+        [
+          "220-1202 2.1",
+          1
+        ],
+        [
+          "220-1202 2.10",
+          1
+        ]
+      ]
+    },
+    {
+      "mode": "study",
+      "question_count": 25,
+      "score_percentage": 56,
+      "top_objectives": [
+        [
+          "220-1202 3.1",
+          6
+        ],
+        [
+          "220-1202 1.2",
+          2
+        ],
+        [
+          "220-1202 1.4",
+          2
+        ],
+        [
+          "220-1202 1.6",
+          2
+        ],
+        [
+          "220-1202 2.4",
+          2
+        ]
+      ]
+    },
+    {
+      "mode": "study",
+      "question_count": 25,
+      "score_percentage": 64,
+      "top_objectives": [
+        [
+          "220-1202 3.1",
+          4
+        ],
+        [
+          "220-1202 1.4",
+          3
+        ],
+        [
+          "220-1202 2.1",
+          3
+        ],
+        [
+          "220-1202 3.4",
+          3
+        ],
+        [
+          "220-1202 4.4",
+          3
+        ]
+      ]
+    },
+    {
+      "mode": "mock",
+      "question_count": 90,
+      "score_percentage": 63,
+      "top_objectives": [
+        [
+          "220-1202 3.1",
+          14
+        ],
+        [
+          "220-1202 1.2",
+          10
+        ],
+        [
+          "220-1202 1.4",
+          7
+        ],
+        [
+          "220-1202 2.1",
+          6
+        ],
+        [
+          "220-1202 4.1",
+          6
+        ]
+      ]
+    },
+    {
+      "mode": "mock",
+      "question_count": 90,
+      "score_percentage": 61,
+      "top_objectives": [
+        [
+          "220-1202 3.1",
+          13
+        ],
+        [
+          "220-1202 1.2",
+          7
+        ],
+        [
+          "220-1202 1.4",
+          6
+        ],
+        [
+          "220-1202 2.1",
+          6
+        ],
+        [
+          "220-1202 2.7",
+          6
+        ]
+      ]
+    }
+  ],
+  "pre_validation": {
+    "readiness_summary": "Core 2 readiness: Borderline. Rolling score is 64.6%. PBQ-like performance is trailing standard questions. Recent sessions are moving in the right direction.",
+    "readiness_snapshot": [
+      {
+        "label": "Overall score",
+        "band": "Borderline",
+        "window": 5,
+        "current": 74.0,
+        "rolling_average": 64.6,
+        "delta": 11.8,
+        "trend_label": "Improving",
+        "samples": 5
+      },
+      {
+        "label": "Objective mastery",
+        "band": "Borderline",
+        "window": 5,
+        "current": 73.0,
+        "rolling_average": 61.0,
+        "delta": 15.0,
+        "trend_label": "Improving",
+        "samples": 5
+      },
+      {
+        "label": "Interactive items",
+        "band": "Borderline",
+        "window": 5,
+        "current": 72.0,
+        "rolling_average": 60.0,
+        "delta": 15.0,
+        "trend_label": "Improving",
+        "samples": 5
+      },
+      {
+        "label": "PBQ-like items",
+        "band": "Not Ready",
+        "window": 5,
+        "current": 70.0,
+        "rolling_average": 47.6,
+        "delta": 28.0,
+        "trend_label": "Improving",
+        "samples": 5
+      }
+    ],
+    "recommended_focus": [
+      {
+        "objective": "220-1202 3.1: Troubleshoot common Windows OS issues",
+        "objective_id": "220-1202 3.1",
+        "objective_title": "Troubleshoot common Windows OS issues",
+        "attempted": 20,
+        "accuracy": 40,
+        "samples": 5,
+        "current": 40.0,
+        "rolling_average": 39.6,
+        "delta": 0.5,
+        "trend_label": "Flat",
+        "readiness_band": "Not Ready",
+        "confidence_label": "High confidence",
+        "next_step": "Recent accuracy is still weak."
+      },
+      {
+        "objective": "220-1202 4.5: Explain prohibited content, privacy, licensing, and policy concepts",
+        "objective_id": "220-1202 4.5",
+        "objective_title": "Explain prohibited content, privacy, licensing, and policy concepts",
+        "attempted": 13,
+        "accuracy": 62,
+        "samples": 5,
+        "current": 50.0,
+        "rolling_average": 60.2,
+        "delta": -12.8,
+        "trend_label": "Declining",
+        "readiness_band": "Borderline",
+        "confidence_label": "High confidence",
+        "next_step": "Recent performance is slipping."
+      },
+      {
+        "objective": "220-1202 1.4: Use common support tools and commands in macOS",
+        "objective_id": "220-1202 1.4",
+        "objective_title": "Use common support tools and commands in macOS",
+        "attempted": 15,
+        "accuracy": 73,
+        "samples": 5,
+        "current": 100.0,
+        "rolling_average": 68.4,
+        "delta": 39.5,
+        "trend_label": "Improving",
+        "readiness_band": "Borderline",
+        "confidence_label": "High confidence",
+        "next_step": "Recent accuracy is below the practice threshold."
+      },
+      {
+        "objective": "220-1202 1.2: Explain Windows features and tools",
+        "objective_id": "220-1202 1.2",
+        "objective_title": "Explain Windows features and tools",
+        "attempted": 16,
+        "accuracy": 69,
+        "samples": 5,
+        "current": 75.0,
+        "rolling_average": 68.6,
+        "delta": 8.0,
+        "trend_label": "Improving",
+        "readiness_band": "Borderline",
+        "confidence_label": "High confidence",
+        "next_step": "Recent accuracy is below the practice threshold."
+      },
+      {
+        "objective": "220-1202 2.1: Explain common security concepts",
+        "objective_id": "220-1202 2.1",
+        "objective_title": "Explain common security concepts",
+        "attempted": 19,
+        "accuracy": 89,
+        "samples": 5,
+        "current": 100.0,
+        "rolling_average": 90.0,
+        "delta": 12.5,
+        "trend_label": "Improving",
+        "readiness_band": "Strongly Ready",
+        "confidence_label": "High confidence",
+        "next_step": "Recent sessions are trending up."
+      }
+    ],
+    "most_improved": [
+      {
+        "objective": "220-1202 1.4: Use common support tools and commands in macOS",
+        "objective_id": "220-1202 1.4",
+        "objective_title": "Use common support tools and commands in macOS",
+        "attempted": 15,
+        "accuracy": 73,
+        "samples": 5,
+        "current": 100.0,
+        "rolling_average": 68.4,
+        "delta": 39.5,
+        "trend_label": "Improving",
+        "readiness_band": "Borderline",
+        "confidence_label": "High confidence",
+        "next_step": "Recent accuracy is below the practice threshold."
+      },
+      {
+        "objective": "220-1202 2.1: Explain common security concepts",
+        "objective_id": "220-1202 2.1",
+        "objective_title": "Explain common security concepts",
+        "attempted": 19,
+        "accuracy": 89,
+        "samples": 5,
+        "current": 100.0,
+        "rolling_average": 90.0,
+        "delta": 12.5,
+        "trend_label": "Improving",
+        "readiness_band": "Strongly Ready",
+        "confidence_label": "High confidence",
+        "next_step": "Recent sessions are trending up."
+      },
+      {
+        "objective": "220-1202 1.2: Explain Windows features and tools",
+        "objective_id": "220-1202 1.2",
+        "objective_title": "Explain Windows features and tools",
+        "attempted": 16,
+        "accuracy": 69,
+        "samples": 5,
+        "current": 75.0,
+        "rolling_average": 68.6,
+        "delta": 8.0,
+        "trend_label": "Improving",
+        "readiness_band": "Borderline",
+        "confidence_label": "High confidence",
+        "next_step": "Recent accuracy is below the practice threshold."
+      },
+      {
+        "objective": "220-1202 3.1: Troubleshoot common Windows OS issues",
+        "objective_id": "220-1202 3.1",
+        "objective_title": "Troubleshoot common Windows OS issues",
+        "attempted": 20,
+        "accuracy": 40,
+        "samples": 5,
+        "current": 40.0,
+        "rolling_average": 39.6,
+        "delta": 0.5,
+        "trend_label": "Flat",
+        "readiness_band": "Not Ready",
+        "confidence_label": "High confidence",
+        "next_step": "Recent accuracy is still weak."
+      }
+    ],
+    "needs_more_reps": [
+      {
+        "objective": "220-1202 2.8: Apply common methods for securing mobile devices",
+        "objective_id": "220-1202 2.8",
+        "objective_title": "Apply common methods for securing mobile devices",
+        "attempted": 2,
+        "accuracy": 0,
+        "samples": 2,
+        "current": 0.0,
+        "rolling_average": 0.0,
+        "delta": 0.0,
+        "trend_label": "Flat",
+        "readiness_band": "Not Ready",
+        "confidence_label": "Low confidence",
+        "next_step": "Needs more reps before the signal is trustworthy."
+      }
+    ]
+  },
+  "post_validation": {
+    "readiness_summary": "Core 2 readiness: Borderline. Rolling score is 62.2%. Objective coverage is keeping pace with the overall score. Recent sessions are trending down and should be corrected quickly.",
+    "readiness_snapshot": [
+      {
+        "label": "Overall score",
+        "band": "Borderline",
+        "window": 5,
+        "current": 61.0,
+        "rolling_average": 62.2,
+        "delta": -8.4,
+        "trend_label": "Declining",
+        "samples": 11
+      },
+      {
+        "label": "Objective mastery",
+        "band": "Borderline",
+        "window": 5,
+        "current": 61.0,
+        "rolling_average": 62.2,
+        "delta": -6.0,
+        "trend_label": "Declining",
+        "samples": 11
+      },
+      {
+        "label": "Interactive items",
+        "band": "Borderline",
+        "window": 5,
+        "current": 60.0,
+        "rolling_average": 61.6,
+        "delta": -5.6,
+        "trend_label": "Declining",
+        "samples": 11
+      },
+      {
+        "label": "PBQ-like items",
+        "band": "Not Ready",
+        "window": 5,
+        "current": 60.0,
+        "rolling_average": 58.8,
+        "delta": -1.4,
+        "trend_label": "Flat",
+        "samples": 11
+      }
+    ],
+    "recommended_focus": [
+      {
+        "objective": "220-1202 3.1: Troubleshoot common Windows OS issues",
+        "objective_id": "220-1202 3.1",
+        "objective_title": "Troubleshoot common Windows OS issues",
+        "attempted": 62,
+        "accuracy": 31,
+        "samples": 11,
+        "current": 38.0,
+        "rolling_average": 33.0,
+        "delta": -16.6,
+        "trend_label": "Declining",
+        "readiness_band": "Not Ready",
+        "confidence_label": "High confidence",
+        "next_step": "Recent performance is slipping."
+      },
+      {
+        "objective": "220-1202 4.5: Explain prohibited content, privacy, licensing, and policy concepts",
+        "objective_id": "220-1202 4.5",
+        "objective_title": "Explain prohibited content, privacy, licensing, and policy concepts",
+        "attempted": 24,
+        "accuracy": 46,
+        "samples": 9,
+        "current": 25.0,
+        "rolling_average": 35.0,
+        "delta": -27.8,
+        "trend_label": "Declining",
+        "readiness_band": "Not Ready",
+        "confidence_label": "High confidence",
+        "next_step": "Recent performance is slipping."
+      },
+      {
+        "objective": "220-1202 4.4: Summarize common safety procedures and environmental impacts",
+        "objective_id": "220-1202 4.4",
+        "objective_title": "Summarize common safety procedures and environmental impacts",
+        "attempted": 14,
+        "accuracy": 36,
+        "samples": 5,
+        "current": 67.0,
+        "rolling_average": 26.6,
+        "delta": 50.5,
+        "trend_label": "Improving",
+        "readiness_band": "Not Ready",
+        "confidence_label": "High confidence",
+        "next_step": "Recent accuracy is still weak."
+      },
+      {
+        "objective": "220-1202 2.8: Apply common methods for securing mobile devices",
+        "objective_id": "220-1202 2.8",
+        "objective_title": "Apply common methods for securing mobile devices",
+        "attempted": 6,
+        "accuracy": 50,
+        "samples": 4,
+        "current": 67.0,
+        "rolling_average": 41.8,
+        "delta": 33.7,
+        "trend_label": "Improving",
+        "readiness_band": "Not Ready",
+        "confidence_label": "Medium confidence",
+        "next_step": "Recent accuracy is still weak."
+      },
+      {
+        "objective": "220-1202 2.10: Apply security settings on SOHO wireless and wired networks",
+        "objective_id": "220-1202 2.10",
+        "objective_title": "Apply security settings on SOHO wireless and wired networks",
+        "attempted": 8,
+        "accuracy": 50,
+        "samples": 4,
+        "current": 62.0,
+        "rolling_average": 53.0,
+        "delta": 12.0,
+        "trend_label": "Improving",
+        "readiness_band": "Not Ready",
+        "confidence_label": "Medium confidence",
+        "next_step": "Recent accuracy is still weak."
+      }
+    ],
+    "most_improved": [
+      {
+        "objective": "220-1202 4.4: Summarize common safety procedures and environmental impacts",
+        "objective_id": "220-1202 4.4",
+        "objective_title": "Summarize common safety procedures and environmental impacts",
+        "attempted": 14,
+        "accuracy": 36,
+        "samples": 5,
+        "current": 67.0,
+        "rolling_average": 26.6,
+        "delta": 50.5,
+        "trend_label": "Improving",
+        "readiness_band": "Not Ready",
+        "confidence_label": "High confidence",
+        "next_step": "Recent accuracy is still weak."
+      },
+      {
+        "objective": "220-1202 3.3: Troubleshoot common mobile OS and application security issues",
+        "objective_id": "220-1202 3.3",
+        "objective_title": "Troubleshoot common mobile OS and application security issues",
+        "attempted": 7,
+        "accuracy": 57,
+        "samples": 3,
+        "current": 100.0,
+        "rolling_average": 66.7,
+        "delta": 50.0,
+        "trend_label": "Improving",
+        "readiness_band": "Borderline",
+        "confidence_label": "Medium confidence",
+        "next_step": "Recent accuracy is below the practice threshold."
+      },
+      {
+        "objective": "220-1202 1.1: Explain basic features of Microsoft Windows editions",
+        "objective_id": "220-1202 1.1",
+        "objective_title": "Explain basic features of Microsoft Windows editions",
+        "attempted": 3,
+        "accuracy": 67,
+        "samples": 3,
+        "current": 100.0,
+        "rolling_average": 66.7,
+        "delta": 50.0,
+        "trend_label": "Improving",
+        "readiness_band": "Borderline",
+        "confidence_label": "Medium confidence",
+        "next_step": "Recent accuracy is below the practice threshold."
+      },
+      {
+        "objective": "220-1202 2.8: Apply common methods for securing mobile devices",
+        "objective_id": "220-1202 2.8",
+        "objective_title": "Apply common methods for securing mobile devices",
+        "attempted": 6,
+        "accuracy": 50,
+        "samples": 4,
+        "current": 67.0,
+        "rolling_average": 41.8,
+        "delta": 33.7,
+        "trend_label": "Improving",
+        "readiness_band": "Not Ready",
+        "confidence_label": "Medium confidence",
+        "next_step": "Recent accuracy is still weak."
+      },
+      {
+        "objective": "220-1202 2.4: Explain common social engineering attacks, threats, and vulnerabilities",
+        "objective_id": "220-1202 2.4",
+        "objective_title": "Explain common social engineering attacks, threats, and vulnerabilities",
+        "attempted": 12,
+        "accuracy": 75,
+        "samples": 6,
+        "current": 100.0,
+        "rolling_average": 77.6,
+        "delta": 27.6,
+        "trend_label": "Improving",
+        "readiness_band": "Likely Ready",
+        "confidence_label": "High confidence",
+        "next_step": "Recent sessions are trending up."
+      }
+    ],
+    "needs_more_reps": [
+      {
+        "objective": "220-1202 2.6: Implement procedures for basic SOHO malware removal",
+        "objective_id": "220-1202 2.6",
+        "objective_title": "Implement procedures for basic SOHO malware removal",
+        "attempted": 2,
+        "accuracy": 50,
+        "samples": 2,
+        "current": 100.0,
+        "rolling_average": 75.0,
+        "delta": 50.0,
+        "trend_label": "Improving",
+        "readiness_band": "Likely Ready",
+        "confidence_label": "Low confidence",
+        "next_step": "Needs more reps before the signal is trustworthy."
+      },
+      {
+        "objective": "220-1202 2.9: Compare and contrast common data destruction and disposal methods",
+        "objective_id": "220-1202 2.9",
+        "objective_title": "Compare and contrast common data destruction and disposal methods",
+        "attempted": 2,
+        "accuracy": 50,
+        "samples": 1,
+        "current": 75.0,
+        "rolling_average": 75.0,
+        "delta": null,
+        "trend_label": "Limited history",
+        "readiness_band": "Likely Ready",
+        "confidence_label": "Low confidence",
+        "next_step": "Needs more reps before the signal is trustworthy."
+      },
+      {
+        "objective": "220-1202 2.11: Configure relevant security settings in a browser",
+        "objective_id": "220-1202 2.11",
+        "objective_title": "Configure relevant security settings in a browser",
+        "attempted": 3,
+        "accuracy": 67,
+        "samples": 2,
+        "current": 50.0,
+        "rolling_average": 75.0,
+        "delta": -50.0,
+        "trend_label": "Declining",
+        "readiness_band": "Likely Ready",
+        "confidence_label": "Low confidence",
+        "next_step": "Needs more reps before the signal is trustworthy."
+      },
+      {
+        "objective": "220-1202 4.6: Use proper communication techniques and professionalism",
+        "objective_id": "220-1202 4.6",
+        "objective_title": "Use proper communication techniques and professionalism",
+        "attempted": 4,
+        "accuracy": 75,
+        "samples": 2,
+        "current": 50.0,
+        "rolling_average": 75.0,
+        "delta": -50.0,
+        "trend_label": "Declining",
+        "readiness_band": "Likely Ready",
+        "confidence_label": "Low confidence",
+        "next_step": "Needs more reps before the signal is trustworthy."
+      },
+      {
+        "objective": "220-1202 2.3: Explain common malware attacks, vectors, threats, and vulnerabilities",
+        "objective_id": "220-1202 2.3",
+        "objective_title": "Explain common malware attacks, vectors, threats, and vulnerabilities",
+        "attempted": 4,
+        "accuracy": 75,
+        "samples": 2,
+        "current": 83.0,
+        "rolling_average": 91.5,
+        "delta": -17.0,
+        "trend_label": "Declining",
+        "readiness_band": "Strongly Ready",
+        "confidence_label": "Low confidence",
+        "next_step": "Needs more reps before the signal is trustworthy."
+      }
+    ]
+  },
+  "validation_checks": {
+    "weak_high_confidence_in_focus": true,
+    "weak_low_confidence_separated_pre_validation": true,
+    "weak_low_confidence_not_in_post_focus_without_confidence": true,
+    "seeded_improving_objective_surfaces_pre_validation": true,
+    "post_validation_most_improved_uses_established_history": true,
+    "strong_objective_not_flagged_for_focus": true,
+    "labels": {
+      "220-1202 1.2": "Explain Windows features and tools",
+      "220-1202 1.3": "Use the appropriate Microsoft Windows settings and features",
+      "220-1202 2.1": "Explain common security concepts",
+      "220-1202 2.4": "Explain common social engineering attacks, threats, and vulnerabilities",
+      "220-1202 2.10": "Apply security settings on SOHO wireless and wired networks",
+      "220-1202 2.7": "Apply workstation security options and hardening techniques",
+      "220-1202 4.4": "Summarize common safety procedures and environmental impacts",
+      "220-1202 4.2": "Apply change management procedures",
+      "220-1202 4.5": "Explain prohibited content, privacy, licensing, and policy concepts",
+      "220-1202 4.1": "Implement best practices for documentation and support information management",
+      "220-1202 1.6": "Configure and manage Microsoft Windows",
+      "220-1202 3.4": "Troubleshoot common personal computer security issues",
+      "220-1202 3.1": "Troubleshoot common Windows OS issues",
+      "220-1202 3.2": "Troubleshoot common mobile OS and application issues",
+      "220-1202 4.6": "Use proper communication techniques and professionalism",
+      "220-1202 1.5": "Use common support tools and commands in Linux and scripting",
+      "220-1202 1.4": "Use common support tools and commands in macOS",
+      "220-1202 2.3": "Explain common malware attacks, vectors, threats, and vulnerabilities",
+      "220-1202 2.11": "Configure relevant security settings in a browser",
+      "220-1202 4.3": "Implement workstation backup and recovery methods",
+      "220-1202 2.6": "Implement procedures for basic SOHO malware removal",
+      "220-1202 3.3": "Troubleshoot common mobile OS and application security issues",
+      "220-1202 2.8": "Apply common methods for securing mobile devices",
+      "220-1202 2.9": "Compare and contrast common data destruction and disposal methods",
+      "220-1202 1.1": "Explain basic features of Microsoft Windows editions"
+    }
+  }
+}

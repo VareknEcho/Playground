@@ -1,0 +1,1236 @@
+{
+  "last_updated": "2026-03-23T21:44:09Z",
+  "objectives": {
+    "220-1201 1.1: Monitor mobile device hardware and use appropriate replacement techniques": {
+      "attempted": 2,
+      "correct": 2,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 1.2: Compare and contrast accessories and connectivity options for mobile devices": {
+      "attempted": 6,
+      "correct": 4,
+      "incorrect": 2,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 1.3: Configure basic mobile device network connectivity and provide application support": {
+      "attempted": 8,
+      "correct": 7,
+      "incorrect": 1,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 2.1: Compare and contrast TCP/UDP ports, protocols, and their purposes": {
+      "attempted": 6,
+      "correct": 5,
+      "incorrect": 1,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 2.2: Explain wireless networking technologies": {
+      "attempted": 3,
+      "correct": 2,
+      "incorrect": 1,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 2.4: Explain common network configuration concepts": {
+      "attempted": 12,
+      "correct": 7,
+      "incorrect": 5,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 2.5: Compare and contrast common networking hardware devices": {
+      "attempted": 3,
+      "correct": 1,
+      "incorrect": 2,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 2.6: Configure basic wired and wireless SOHO networks": {
+      "attempted": 4,
+      "correct": 2,
+      "incorrect": 2,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 2.7: Compare and contrast internet connection types, network types, and their characteristics": {
+      "attempted": 1,
+      "correct": 0,
+      "incorrect": 1,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 2.8: Explain networking tools and their purposes": {
+      "attempted": 3,
+      "correct": 2,
+      "incorrect": 1,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 3.1: Compare and contrast display components and attributes": {
+      "attempted": 2,
+      "correct": 1,
+      "incorrect": 1,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 3.2: Summarize basic cable types and their connectors, features, and purposes": {
+      "attempted": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 3.3: Compare and contrast RAM characteristics": {
+      "attempted": 5,
+      "correct": 2,
+      "incorrect": 3,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 3.4: Compare and contrast storage devices": {
+      "attempted": 8,
+      "correct": 5,
+      "incorrect": 3,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 3.5: Install and configure motherboards, CPUs, and add-on cards": {
+      "attempted": 8,
+      "correct": 7,
+      "incorrect": 1,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 3.6: Install the appropriate power supply": {
+      "attempted": 3,
+      "correct": 3,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 3.7: Deploy and configure multifunction devices, printers, and settings": {
+      "attempted": 2,
+      "correct": 1,
+      "incorrect": 1,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 3.8: Perform appropriate printer maintenance": {
+      "attempted": 7,
+      "correct": 3,
+      "incorrect": 4,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 4.1: Explain virtualization concepts": {
+      "attempted": 10,
+      "correct": 6,
+      "incorrect": 4,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 4.2: Summarize cloud computing concepts": {
+      "attempted": 7,
+      "correct": 5,
+      "incorrect": 2,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 5.1: Troubleshoot motherboards, RAM, CPUs, and power": {
+      "attempted": 9,
+      "correct": 7,
+      "incorrect": 2,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 5.2: Troubleshoot drive and RAID issues": {
+      "attempted": 2,
+      "correct": 2,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 5.3: Troubleshoot video, projector, and display issues": {
+      "attempted": 8,
+      "correct": 5,
+      "incorrect": 3,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 5.4: Troubleshoot common mobile device issues": {
+      "attempted": 5,
+      "correct": 4,
+      "incorrect": 1,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 5.5: Troubleshoot common printer issues": {
+      "attempted": 3,
+      "correct": 3,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 5.6: Troubleshoot common wired and wireless network issues": {
+      "attempted": 9,
+      "correct": 6,
+      "incorrect": 3,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1201 TM: Troubleshooting methodology competency reference": {
+      "attempted": 2,
+      "correct": 2,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T20:15:06Z"
+    },
+    "220-1202 1.1: Explain basic features of Microsoft Windows editions": {
+      "attempted": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 1.2: Explain Windows features and tools": {
+      "attempted": 11,
+      "correct": 11,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 1.3: Use the appropriate Microsoft Windows settings and features": {
+      "attempted": 5,
+      "correct": 4,
+      "incorrect": 1,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 1.4: Use common support tools and commands in macOS": {
+      "attempted": 9,
+      "correct": 8,
+      "incorrect": 1,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 1.5: Use common support tools and commands in Linux and scripting": {
+      "attempted": 4,
+      "correct": 3,
+      "incorrect": 1,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 1.6: Configure and manage Microsoft Windows": {
+      "attempted": 3,
+      "correct": 3,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 2.10: Apply security settings on SOHO wireless and wired networks": {
+      "attempted": 3,
+      "correct": 1,
+      "incorrect": 2,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 2.11: Configure relevant security settings in a browser": {
+      "attempted": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 2.1: Explain common security concepts": {
+      "attempted": 12,
+      "correct": 8,
+      "incorrect": 4,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 2.3: Explain common malware attacks, vectors, threats, and vulnerabilities": {
+      "attempted": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 2.4: Explain common social engineering attacks, threats, and vulnerabilities": {
+      "attempted": 3,
+      "correct": 3,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 2.6: Implement procedures for basic SOHO malware removal": {
+      "attempted": 1,
+      "correct": 0,
+      "incorrect": 1,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 2.7: Apply workstation security options and hardening techniques": {
+      "attempted": 6,
+      "correct": 6,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 2.8: Apply common methods for securing mobile devices": {
+      "attempted": 4,
+      "correct": 4,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 2.9: Compare and contrast common data destruction and disposal methods": {
+      "attempted": 1,
+      "correct": 0,
+      "incorrect": 1,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 3.1: Troubleshoot common Windows OS issues": {
+      "attempted": 17,
+      "correct": 16,
+      "incorrect": 1,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 3.2: Troubleshoot common mobile OS and application issues": {
+      "attempted": 2,
+      "correct": 2,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 3.3: Troubleshoot common mobile OS and application security issues": {
+      "attempted": 5,
+      "correct": 5,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 3.4: Troubleshoot common personal computer security issues": {
+      "attempted": 2,
+      "correct": 2,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 4.1: Implement best practices for documentation and support information management": {
+      "attempted": 7,
+      "correct": 7,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 4.2: Apply change management procedures": {
+      "attempted": 4,
+      "correct": 4,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 4.3: Implement workstation backup and recovery methods": {
+      "attempted": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 4.4: Summarize common safety procedures and environmental impacts": {
+      "attempted": 6,
+      "correct": 6,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 4.5: Explain prohibited content, privacy, licensing, and policy concepts": {
+      "attempted": 3,
+      "correct": 3,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T21:44:09Z"
+    },
+    "220-1202 4.6: Use proper communication techniques and professionalism": {
+      "attempted": 2,
+      "correct": 2,
+      "incorrect": 0,
+      "last_updated": "2026-03-23T21:44:09Z"
+    }
+  },
+  "session_history": [
+    {
+      "core": "Core 1",
+      "interactive_count": 4,
+      "interactive_percentage": 75,
+      "mode_key": "drill",
+      "mode_label": "Quick Drill",
+      "objective_mastery_percentage": 70,
+      "objective_results": {
+        "220-1201 1.2: Compare and contrast accessories and connectivity options for mobile devices": {
+          "interactive": 0,
+          "objective_id": "220-1201 1.2",
+          "objective_title": "Compare and contrast accessories and connectivity options for mobile devices",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1201 2.2: Explain wireless networking technologies": {
+          "interactive": 0,
+          "objective_id": "220-1201 2.2",
+          "objective_title": "Explain wireless networking technologies",
+          "pbq_like": 0,
+          "percentage": 0,
+          "points": 0.0,
+          "total": 1
+        },
+        "220-1201 2.4: Explain common network configuration concepts": {
+          "interactive": 1,
+          "objective_id": "220-1201 2.4",
+          "objective_title": "Explain common network configuration concepts",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 2.0,
+          "total": 2
+        },
+        "220-1201 3.3: Compare and contrast RAM characteristics": {
+          "interactive": 1,
+          "objective_id": "220-1201 3.3",
+          "objective_title": "Compare and contrast RAM characteristics",
+          "pbq_like": 1,
+          "percentage": 0,
+          "points": 0.0,
+          "total": 1
+        },
+        "220-1201 3.4: Compare and contrast storage devices": {
+          "interactive": 0,
+          "objective_id": "220-1201 3.4",
+          "objective_title": "Compare and contrast storage devices",
+          "pbq_like": 0,
+          "percentage": 0,
+          "points": 0.0,
+          "total": 1
+        },
+        "220-1201 3.8: Perform appropriate printer maintenance": {
+          "interactive": 0,
+          "objective_id": "220-1201 3.8",
+          "objective_title": "Perform appropriate printer maintenance",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1201 4.1: Explain virtualization concepts": {
+          "interactive": 1,
+          "objective_id": "220-1201 4.1",
+          "objective_title": "Explain virtualization concepts",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 2.0,
+          "total": 2
+        },
+        "220-1201 5.1: Troubleshoot motherboards, RAM, CPUs, and power": {
+          "interactive": 0,
+          "objective_id": "220-1201 5.1",
+          "objective_title": "Troubleshoot motherboards, RAM, CPUs, and power",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1201 5.3: Troubleshoot video, projector, and display issues": {
+          "interactive": 0,
+          "objective_id": "220-1201 5.3",
+          "objective_title": "Troubleshoot video, projector, and display issues",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1201 5.4: Troubleshoot common mobile device issues": {
+          "interactive": 1,
+          "objective_id": "220-1201 5.4",
+          "objective_title": "Troubleshoot common mobile device issues",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        }
+      },
+      "pbq_like_count": 3,
+      "pbq_like_percentage": 67,
+      "question_count": 12,
+      "score_percentage": 75,
+      "series_code": "220-1201",
+      "timestamp": "2026-03-23T14:45:46Z"
+    },
+    {
+      "core": "Core 2",
+      "interactive_count": 6,
+      "interactive_percentage": 83,
+      "mode_key": "drill",
+      "mode_label": "Quick Drill",
+      "objective_mastery_percentage": 95,
+      "objective_results": {
+        "220-1202 1.4: Use common support tools and commands in macOS": {
+          "interactive": 1,
+          "objective_id": "220-1202 1.4",
+          "objective_title": "Use common support tools and commands in macOS",
+          "pbq_like": 0,
+          "percentage": 50,
+          "points": 1.0,
+          "total": 2
+        },
+        "220-1202 1.6: Configure and manage Microsoft Windows": {
+          "interactive": 0,
+          "objective_id": "220-1202 1.6",
+          "objective_title": "Configure and manage Microsoft Windows",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1202 2.1: Explain common security concepts": {
+          "interactive": 0,
+          "objective_id": "220-1202 2.1",
+          "objective_title": "Explain common security concepts",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1202 2.7: Apply workstation security options and hardening techniques": {
+          "interactive": 1,
+          "objective_id": "220-1202 2.7",
+          "objective_title": "Apply workstation security options and hardening techniques",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1202 2.8: Apply common methods for securing mobile devices": {
+          "interactive": 0,
+          "objective_id": "220-1202 2.8",
+          "objective_title": "Apply common methods for securing mobile devices",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1202 3.1: Troubleshoot common Windows OS issues": {
+          "interactive": 1,
+          "objective_id": "220-1202 3.1",
+          "objective_title": "Troubleshoot common Windows OS issues",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1202 3.3: Troubleshoot common mobile OS and application security issues": {
+          "interactive": 1,
+          "objective_id": "220-1202 3.3",
+          "objective_title": "Troubleshoot common mobile OS and application security issues",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 2.0,
+          "total": 2
+        },
+        "220-1202 4.1: Implement best practices for documentation and support information management": {
+          "interactive": 1,
+          "objective_id": "220-1202 4.1",
+          "objective_title": "Implement best practices for documentation and support information management",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1202 4.2: Apply change management procedures": {
+          "interactive": 1,
+          "objective_id": "220-1202 4.2",
+          "objective_title": "Apply change management procedures",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1202 4.4: Summarize common safety procedures and environmental impacts": {
+          "interactive": 0,
+          "objective_id": "220-1202 4.4",
+          "objective_title": "Summarize common safety procedures and environmental impacts",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        }
+      },
+      "pbq_like_count": 4,
+      "pbq_like_percentage": 100,
+      "question_count": 12,
+      "score_percentage": 92,
+      "series_code": "220-1202",
+      "timestamp": "2026-03-23T16:43:30Z"
+    },
+    {
+      "core": "Core 1",
+      "interactive_count": 4,
+      "interactive_percentage": 75,
+      "mode_key": "drill",
+      "mode_label": "Quick Drill",
+      "objective_mastery_percentage": 95,
+      "objective_results": {
+        "220-1201 1.3: Configure basic mobile device network connectivity and provide application support": {
+          "interactive": 1,
+          "objective_id": "220-1201 1.3",
+          "objective_title": "Configure basic mobile device network connectivity and provide application support",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1201 2.1: Compare and contrast TCP/UDP ports, protocols, and their purposes": {
+          "interactive": 0,
+          "objective_id": "220-1201 2.1",
+          "objective_title": "Compare and contrast TCP/UDP ports, protocols, and their purposes",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1201 2.4: Explain common network configuration concepts": {
+          "interactive": 0,
+          "objective_id": "220-1201 2.4",
+          "objective_title": "Explain common network configuration concepts",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1201 2.8: Explain networking tools and their purposes": {
+          "interactive": 0,
+          "objective_id": "220-1201 2.8",
+          "objective_title": "Explain networking tools and their purposes",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1201 3.4: Compare and contrast storage devices": {
+          "interactive": 1,
+          "objective_id": "220-1201 3.4",
+          "objective_title": "Compare and contrast storage devices",
+          "pbq_like": 1,
+          "percentage": 50,
+          "points": 1.0,
+          "total": 2
+        },
+        "220-1201 3.5: Install and configure motherboards, CPUs, and add-on cards": {
+          "interactive": 0,
+          "objective_id": "220-1201 3.5",
+          "objective_title": "Install and configure motherboards, CPUs, and add-on cards",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1201 4.1: Explain virtualization concepts": {
+          "interactive": 1,
+          "objective_id": "220-1201 4.1",
+          "objective_title": "Explain virtualization concepts",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1201 4.2: Summarize cloud computing concepts": {
+          "interactive": 0,
+          "objective_id": "220-1201 4.2",
+          "objective_title": "Summarize cloud computing concepts",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1201 5.3: Troubleshoot video, projector, and display issues": {
+          "interactive": 1,
+          "objective_id": "220-1201 5.3",
+          "objective_title": "Troubleshoot video, projector, and display issues",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1201 5.4: Troubleshoot common mobile device issues": {
+          "interactive": 0,
+          "objective_id": "220-1201 5.4",
+          "objective_title": "Troubleshoot common mobile device issues",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1201 TM: Troubleshooting methodology competency reference": {
+          "interactive": 0,
+          "objective_id": "220-1201 TM",
+          "objective_title": "Troubleshooting methodology competency reference",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        }
+      },
+      "pbq_like_count": 4,
+      "pbq_like_percentage": 75,
+      "question_count": 12,
+      "score_percentage": 92,
+      "series_code": "220-1201",
+      "timestamp": "2026-03-23T17:40:45Z"
+    },
+    {
+      "core": "Core 2",
+      "interactive_count": 4,
+      "interactive_percentage": 75,
+      "mode_key": "drill",
+      "mode_label": "Quick Drill",
+      "objective_mastery_percentage": 81,
+      "objective_results": {
+        "220-1202 1.2: Explain Windows features and tools": {
+          "interactive": 0,
+          "objective_id": "220-1202 1.2",
+          "objective_title": "Explain Windows features and tools",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1202 1.3: Use the appropriate Microsoft Windows settings and features": {
+          "interactive": 0,
+          "objective_id": "220-1202 1.3",
+          "objective_title": "Use the appropriate Microsoft Windows settings and features",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1202 1.4: Use common support tools and commands in macOS": {
+          "interactive": 0,
+          "objective_id": "220-1202 1.4",
+          "objective_title": "Use common support tools and commands in macOS",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 2.0,
+          "total": 2
+        },
+        "220-1202 2.10: Apply security settings on SOHO wireless and wired networks": {
+          "interactive": 1,
+          "objective_id": "220-1202 2.10",
+          "objective_title": "Apply security settings on SOHO wireless and wired networks",
+          "pbq_like": 0,
+          "percentage": 0,
+          "points": 0.0,
+          "total": 1
+        },
+        "220-1202 2.1: Explain common security concepts": {
+          "interactive": 0,
+          "objective_id": "220-1202 2.1",
+          "objective_title": "Explain common security concepts",
+          "pbq_like": 0,
+          "percentage": 50,
+          "points": 1.0,
+          "total": 2
+        },
+        "220-1202 3.1: Troubleshoot common Windows OS issues": {
+          "interactive": 3,
+          "objective_id": "220-1202 3.1",
+          "objective_title": "Troubleshoot common Windows OS issues",
+          "pbq_like": 3,
+          "percentage": 100,
+          "points": 3.0,
+          "total": 3
+        },
+        "220-1202 4.4: Summarize common safety procedures and environmental impacts": {
+          "interactive": 0,
+          "objective_id": "220-1202 4.4",
+          "objective_title": "Summarize common safety procedures and environmental impacts",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1202 4.5: Explain prohibited content, privacy, licensing, and policy concepts": {
+          "interactive": 0,
+          "objective_id": "220-1202 4.5",
+          "objective_title": "Explain prohibited content, privacy, licensing, and policy concepts",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        }
+      },
+      "pbq_like_count": 3,
+      "pbq_like_percentage": 100,
+      "question_count": 12,
+      "score_percentage": 83,
+      "series_code": "220-1202",
+      "timestamp": "2026-03-23T18:07:06Z"
+    },
+    {
+      "core": "Core 1",
+      "interactive_count": 36,
+      "interactive_percentage": 83,
+      "mode_key": "mock",
+      "mode_label": "Mock Exam",
+      "objective_mastery_percentage": 84,
+      "objective_results": {
+        "220-1201 1.1: Monitor mobile device hardware and use appropriate replacement techniques": {
+          "interactive": 1,
+          "objective_id": "220-1201 1.1",
+          "objective_title": "Monitor mobile device hardware and use appropriate replacement techniques",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 2.0,
+          "total": 2
+        },
+        "220-1201 1.2: Compare and contrast accessories and connectivity options for mobile devices": {
+          "interactive": 0,
+          "objective_id": "220-1201 1.2",
+          "objective_title": "Compare and contrast accessories and connectivity options for mobile devices",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 3.0,
+          "total": 3
+        },
+        "220-1201 1.3: Configure basic mobile device network connectivity and provide application support": {
+          "interactive": 3,
+          "objective_id": "220-1201 1.3",
+          "objective_title": "Configure basic mobile device network connectivity and provide application support",
+          "pbq_like": 3,
+          "percentage": 100,
+          "points": 6.0,
+          "total": 6
+        },
+        "220-1201 2.1: Compare and contrast TCP/UDP ports, protocols, and their purposes": {
+          "interactive": 0,
+          "objective_id": "220-1201 2.1",
+          "objective_title": "Compare and contrast TCP/UDP ports, protocols, and their purposes",
+          "pbq_like": 0,
+          "percentage": 80,
+          "points": 4.0,
+          "total": 5
+        },
+        "220-1201 2.2: Explain wireless networking technologies": {
+          "interactive": 1,
+          "objective_id": "220-1201 2.2",
+          "objective_title": "Explain wireless networking technologies",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 2.0,
+          "total": 2
+        },
+        "220-1201 2.4: Explain common network configuration concepts": {
+          "interactive": 3,
+          "objective_id": "220-1201 2.4",
+          "objective_title": "Explain common network configuration concepts",
+          "pbq_like": 1,
+          "percentage": 57,
+          "points": 4.0,
+          "total": 7
+        },
+        "220-1201 2.5: Compare and contrast common networking hardware devices": {
+          "interactive": 0,
+          "objective_id": "220-1201 2.5",
+          "objective_title": "Compare and contrast common networking hardware devices",
+          "pbq_like": 0,
+          "percentage": 50,
+          "points": 1.0,
+          "total": 2
+        },
+        "220-1201 2.6: Configure basic wired and wireless SOHO networks": {
+          "interactive": 2,
+          "objective_id": "220-1201 2.6",
+          "objective_title": "Configure basic wired and wireless SOHO networks",
+          "pbq_like": 2,
+          "percentage": 100,
+          "points": 2.0,
+          "total": 2
+        },
+        "220-1201 2.7: Compare and contrast internet connection types, network types, and their characteristics": {
+          "interactive": 1,
+          "objective_id": "220-1201 2.7",
+          "objective_title": "Compare and contrast internet connection types, network types, and their characteristics",
+          "pbq_like": 1,
+          "percentage": 0,
+          "points": 0.0,
+          "total": 1
+        },
+        "220-1201 2.8: Explain networking tools and their purposes": {
+          "interactive": 0,
+          "objective_id": "220-1201 2.8",
+          "objective_title": "Explain networking tools and their purposes",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1201 3.1: Compare and contrast display components and attributes": {
+          "interactive": 1,
+          "objective_id": "220-1201 3.1",
+          "objective_title": "Compare and contrast display components and attributes",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1201 3.2: Summarize basic cable types and their connectors, features, and purposes": {
+          "interactive": 0,
+          "objective_id": "220-1201 3.2",
+          "objective_title": "Summarize basic cable types and their connectors, features, and purposes",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1201 3.3: Compare and contrast RAM characteristics": {
+          "interactive": 3,
+          "objective_id": "220-1201 3.3",
+          "objective_title": "Compare and contrast RAM characteristics",
+          "pbq_like": 3,
+          "percentage": 50,
+          "points": 2.0,
+          "total": 4
+        },
+        "220-1201 3.4: Compare and contrast storage devices": {
+          "interactive": 2,
+          "objective_id": "220-1201 3.4",
+          "objective_title": "Compare and contrast storage devices",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 4.0,
+          "total": 4
+        },
+        "220-1201 3.5: Install and configure motherboards, CPUs, and add-on cards": {
+          "interactive": 1,
+          "objective_id": "220-1201 3.5",
+          "objective_title": "Install and configure motherboards, CPUs, and add-on cards",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 6.0,
+          "total": 6
+        },
+        "220-1201 3.6: Install the appropriate power supply": {
+          "interactive": 0,
+          "objective_id": "220-1201 3.6",
+          "objective_title": "Install the appropriate power supply",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 3.0,
+          "total": 3
+        },
+        "220-1201 3.7: Deploy and configure multifunction devices, printers, and settings": {
+          "interactive": 1,
+          "objective_id": "220-1201 3.7",
+          "objective_title": "Deploy and configure multifunction devices, printers, and settings",
+          "pbq_like": 1,
+          "percentage": 50,
+          "points": 1.0,
+          "total": 2
+        },
+        "220-1201 3.8: Perform appropriate printer maintenance": {
+          "interactive": 1,
+          "objective_id": "220-1201 3.8",
+          "objective_title": "Perform appropriate printer maintenance",
+          "pbq_like": 1,
+          "percentage": 67,
+          "points": 2.0,
+          "total": 3
+        },
+        "220-1201 4.1: Explain virtualization concepts": {
+          "interactive": 2,
+          "objective_id": "220-1201 4.1",
+          "objective_title": "Explain virtualization concepts",
+          "pbq_like": 2,
+          "percentage": 75,
+          "points": 3.0,
+          "total": 4
+        },
+        "220-1201 4.2: Summarize cloud computing concepts": {
+          "interactive": 1,
+          "objective_id": "220-1201 4.2",
+          "objective_title": "Summarize cloud computing concepts",
+          "pbq_like": 1,
+          "percentage": 67,
+          "points": 4.0,
+          "total": 6
+        },
+        "220-1201 5.1: Troubleshoot motherboards, RAM, CPUs, and power": {
+          "interactive": 5,
+          "objective_id": "220-1201 5.1",
+          "objective_title": "Troubleshoot motherboards, RAM, CPUs, and power",
+          "pbq_like": 5,
+          "percentage": 100,
+          "points": 6.0,
+          "total": 6
+        },
+        "220-1201 5.2: Troubleshoot drive and RAID issues": {
+          "interactive": 0,
+          "objective_id": "220-1201 5.2",
+          "objective_title": "Troubleshoot drive and RAID issues",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 2.0,
+          "total": 2
+        },
+        "220-1201 5.3: Troubleshoot video, projector, and display issues": {
+          "interactive": 1,
+          "objective_id": "220-1201 5.3",
+          "objective_title": "Troubleshoot video, projector, and display issues",
+          "pbq_like": 1,
+          "percentage": 94,
+          "points": 3.75,
+          "total": 4
+        },
+        "220-1201 5.4: Troubleshoot common mobile device issues": {
+          "interactive": 0,
+          "objective_id": "220-1201 5.4",
+          "objective_title": "Troubleshoot common mobile device issues",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 2.0,
+          "total": 2
+        },
+        "220-1201 5.5: Troubleshoot common printer issues": {
+          "interactive": 2,
+          "objective_id": "220-1201 5.5",
+          "objective_title": "Troubleshoot common printer issues",
+          "pbq_like": 2,
+          "percentage": 100,
+          "points": 3.0,
+          "total": 3
+        },
+        "220-1201 5.6: Troubleshoot common wired and wireless network issues": {
+          "interactive": 5,
+          "objective_id": "220-1201 5.6",
+          "objective_title": "Troubleshoot common wired and wireless network issues",
+          "pbq_like": 5,
+          "percentage": 86,
+          "points": 6.0,
+          "total": 7
+        },
+        "220-1201 TM: Troubleshooting methodology competency reference": {
+          "interactive": 0,
+          "objective_id": "220-1201 TM",
+          "objective_title": "Troubleshooting methodology competency reference",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        }
+      },
+      "pbq_like_count": 33,
+      "pbq_like_percentage": 84,
+      "question_count": 90,
+      "score_percentage": 84,
+      "series_code": "220-1201",
+      "timestamp": "2026-03-23T20:15:06Z"
+    },
+    {
+      "core": "Core 2",
+      "interactive_count": 50,
+      "interactive_percentage": 93,
+      "mode_key": "mock",
+      "mode_label": "Mock Exam",
+      "objective_mastery_percentage": 90,
+      "objective_results": {
+        "220-1202 1.1: Explain basic features of Microsoft Windows editions": {
+          "interactive": 0,
+          "objective_id": "220-1202 1.1",
+          "objective_title": "Explain basic features of Microsoft Windows editions",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1202 1.2: Explain Windows features and tools": {
+          "interactive": 3,
+          "objective_id": "220-1202 1.2",
+          "objective_title": "Explain Windows features and tools",
+          "pbq_like": 3,
+          "percentage": 100,
+          "points": 10.0,
+          "total": 10
+        },
+        "220-1202 1.3: Use the appropriate Microsoft Windows settings and features": {
+          "interactive": 2,
+          "objective_id": "220-1202 1.3",
+          "objective_title": "Use the appropriate Microsoft Windows settings and features",
+          "pbq_like": 1,
+          "percentage": 94,
+          "points": 3.75,
+          "total": 4
+        },
+        "220-1202 1.4: Use common support tools and commands in macOS": {
+          "interactive": 2,
+          "objective_id": "220-1202 1.4",
+          "objective_title": "Use common support tools and commands in macOS",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 5.0,
+          "total": 5
+        },
+        "220-1202 1.5: Use common support tools and commands in Linux and scripting": {
+          "interactive": 1,
+          "objective_id": "220-1202 1.5",
+          "objective_title": "Use common support tools and commands in Linux and scripting",
+          "pbq_like": 1,
+          "percentage": 75,
+          "points": 3.0,
+          "total": 4
+        },
+        "220-1202 1.6: Configure and manage Microsoft Windows": {
+          "interactive": 2,
+          "objective_id": "220-1202 1.6",
+          "objective_title": "Configure and manage Microsoft Windows",
+          "pbq_like": 2,
+          "percentage": 100,
+          "points": 2.0,
+          "total": 2
+        },
+        "220-1202 2.10: Apply security settings on SOHO wireless and wired networks": {
+          "interactive": 1,
+          "objective_id": "220-1202 2.10",
+          "objective_title": "Apply security settings on SOHO wireless and wired networks",
+          "pbq_like": 0,
+          "percentage": 50,
+          "points": 1.0,
+          "total": 2
+        },
+        "220-1202 2.11: Configure relevant security settings in a browser": {
+          "interactive": 1,
+          "objective_id": "220-1202 2.11",
+          "objective_title": "Configure relevant security settings in a browser",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1202 2.1: Explain common security concepts": {
+          "interactive": 3,
+          "objective_id": "220-1202 2.1",
+          "objective_title": "Explain common security concepts",
+          "pbq_like": 2,
+          "percentage": 72,
+          "points": 6.5,
+          "total": 9
+        },
+        "220-1202 2.3: Explain common malware attacks, vectors, threats, and vulnerabilities": {
+          "interactive": 0,
+          "objective_id": "220-1202 2.3",
+          "objective_title": "Explain common malware attacks, vectors, threats, and vulnerabilities",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1202 2.4: Explain common social engineering attacks, threats, and vulnerabilities": {
+          "interactive": 1,
+          "objective_id": "220-1202 2.4",
+          "objective_title": "Explain common social engineering attacks, threats, and vulnerabilities",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 3.0,
+          "total": 3
+        },
+        "220-1202 2.6: Implement procedures for basic SOHO malware removal": {
+          "interactive": 1,
+          "objective_id": "220-1202 2.6",
+          "objective_title": "Implement procedures for basic SOHO malware removal",
+          "pbq_like": 1,
+          "percentage": 0,
+          "points": 0.0,
+          "total": 1
+        },
+        "220-1202 2.7: Apply workstation security options and hardening techniques": {
+          "interactive": 4,
+          "objective_id": "220-1202 2.7",
+          "objective_title": "Apply workstation security options and hardening techniques",
+          "pbq_like": 4,
+          "percentage": 100,
+          "points": 5.0,
+          "total": 5
+        },
+        "220-1202 2.8: Apply common methods for securing mobile devices": {
+          "interactive": 1,
+          "objective_id": "220-1202 2.8",
+          "objective_title": "Apply common methods for securing mobile devices",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 3.0,
+          "total": 3
+        },
+        "220-1202 2.9: Compare and contrast common data destruction and disposal methods": {
+          "interactive": 1,
+          "objective_id": "220-1202 2.9",
+          "objective_title": "Compare and contrast common data destruction and disposal methods",
+          "pbq_like": 1,
+          "percentage": 67,
+          "points": 0.67,
+          "total": 1
+        },
+        "220-1202 3.1: Troubleshoot common Windows OS issues": {
+          "interactive": 12,
+          "objective_id": "220-1202 3.1",
+          "objective_title": "Troubleshoot common Windows OS issues",
+          "pbq_like": 12,
+          "percentage": 98,
+          "points": 12.75,
+          "total": 13
+        },
+        "220-1202 3.2: Troubleshoot common mobile OS and application issues": {
+          "interactive": 2,
+          "objective_id": "220-1202 3.2",
+          "objective_title": "Troubleshoot common mobile OS and application issues",
+          "pbq_like": 2,
+          "percentage": 100,
+          "points": 2.0,
+          "total": 2
+        },
+        "220-1202 3.3: Troubleshoot common mobile OS and application security issues": {
+          "interactive": 2,
+          "objective_id": "220-1202 3.3",
+          "objective_title": "Troubleshoot common mobile OS and application security issues",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 3.0,
+          "total": 3
+        },
+        "220-1202 3.4: Troubleshoot common personal computer security issues": {
+          "interactive": 1,
+          "objective_id": "220-1202 3.4",
+          "objective_title": "Troubleshoot common personal computer security issues",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 2.0,
+          "total": 2
+        },
+        "220-1202 4.1: Implement best practices for documentation and support information management": {
+          "interactive": 4,
+          "objective_id": "220-1202 4.1",
+          "objective_title": "Implement best practices for documentation and support information management",
+          "pbq_like": 4,
+          "percentage": 100,
+          "points": 6.0,
+          "total": 6
+        },
+        "220-1202 4.2: Apply change management procedures": {
+          "interactive": 2,
+          "objective_id": "220-1202 4.2",
+          "objective_title": "Apply change management procedures",
+          "pbq_like": 2,
+          "percentage": 100,
+          "points": 3.0,
+          "total": 3
+        },
+        "220-1202 4.3: Implement workstation backup and recovery methods": {
+          "interactive": 1,
+          "objective_id": "220-1202 4.3",
+          "objective_title": "Implement workstation backup and recovery methods",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 1.0,
+          "total": 1
+        },
+        "220-1202 4.4: Summarize common safety procedures and environmental impacts": {
+          "interactive": 1,
+          "objective_id": "220-1202 4.4",
+          "objective_title": "Summarize common safety procedures and environmental impacts",
+          "pbq_like": 1,
+          "percentage": 100,
+          "points": 4.0,
+          "total": 4
+        },
+        "220-1202 4.5: Explain prohibited content, privacy, licensing, and policy concepts": {
+          "interactive": 0,
+          "objective_id": "220-1202 4.5",
+          "objective_title": "Explain prohibited content, privacy, licensing, and policy concepts",
+          "pbq_like": 0,
+          "percentage": 100,
+          "points": 2.0,
+          "total": 2
+        },
+        "220-1202 4.6: Use proper communication techniques and professionalism": {
+          "interactive": 2,
+          "objective_id": "220-1202 4.6",
+          "objective_title": "Use proper communication techniques and professionalism",
+          "pbq_like": 2,
+          "percentage": 100,
+          "points": 2.0,
+          "total": 2
+        }
+      },
+      "pbq_like_count": 44,
+      "pbq_like_percentage": 95,
+      "question_count": 90,
+      "score_percentage": 93,
+      "series_code": "220-1202",
+      "timestamp": "2026-03-23T21:44:09Z"
+    }
+  ],
+  "sessions_completed": 7,
+  "version": 2
+}
